@@ -25,7 +25,7 @@ The database contains seven tables:
 - 290 Python challenges
 - 290 sample examples
 - 873 test cases
-- Hints table created
+- Hints table created and populated: 580 hints (2 progressive hints for each of the 290 challenges)
 
 ## Backup and Restore
 
