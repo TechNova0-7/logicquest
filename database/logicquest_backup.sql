@@ -2,12 +2,10 @@
 -- PostgreSQL database dump
 --
 
-\restrict 9gnszgwMlUUvu1gVXv3Cy6L7riJEliph9BDzmeCU4ZErY3T1a9fOJHc4zWlW5zp
+\restrict v5QhhMVX8Xt5lgpM8kxwp1LgRuzWlk7Xo77sDlkry0UZ4oioVufplBdrtjm7Jgy
 
 -- Dumped from database version 19.0
 -- Dumped by pg_dump version 19.0
-
--- Started on 2026-12-04 13:24:18
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -26,7 +24,6 @@ SET default_tablespace = '';
 SET default_table_access_method = heap;
 
 --
--- TOC entry 234 (class 1259 OID 16489)
 -- Name: challenge_examples; Type: TABLE; Schema: public; Owner: postgres
 --
 
@@ -43,7 +40,6 @@ CREATE TABLE public.challenge_examples (
 ALTER TABLE public.challenge_examples OWNER TO postgres;
 
 --
--- TOC entry 233 (class 1259 OID 16488)
 -- Name: challenge_examples_example_id_seq; Type: SEQUENCE; Schema: public; Owner: postgres
 --
 
@@ -59,8 +55,6 @@ CREATE SEQUENCE public.challenge_examples_example_id_seq
 ALTER SEQUENCE public.challenge_examples_example_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5149 (class 0 OID 0)
--- Dependencies: 233
 -- Name: challenge_examples_example_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
 
@@ -68,7 +62,6 @@ ALTER SEQUENCE public.challenge_examples_example_id_seq OWNED BY public.challeng
 
 
 --
--- TOC entry 232 (class 1259 OID 16464)
 -- Name: challenges; Type: TABLE; Schema: public; Owner: postgres
 --
 
@@ -91,7 +84,6 @@ CREATE TABLE public.challenges (
 ALTER TABLE public.challenges OWNER TO postgres;
 
 --
--- TOC entry 231 (class 1259 OID 16463)
 -- Name: challenges_challenge_id_seq; Type: SEQUENCE; Schema: public; Owner: postgres
 --
 
@@ -107,8 +99,6 @@ CREATE SEQUENCE public.challenges_challenge_id_seq
 ALTER SEQUENCE public.challenges_challenge_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5150 (class 0 OID 0)
--- Dependencies: 231
 -- Name: challenges_challenge_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
 
@@ -116,7 +106,6 @@ ALTER SEQUENCE public.challenges_challenge_id_seq OWNED BY public.challenges.cha
 
 
 --
--- TOC entry 238 (class 1259 OID 16530)
 -- Name: hints; Type: TABLE; Schema: public; Owner: postgres
 --
 
@@ -131,7 +120,6 @@ CREATE TABLE public.hints (
 ALTER TABLE public.hints OWNER TO postgres;
 
 --
--- TOC entry 237 (class 1259 OID 16529)
 -- Name: hints_hint_id_seq; Type: SEQUENCE; Schema: public; Owner: postgres
 --
 
@@ -147,8 +135,6 @@ CREATE SEQUENCE public.hints_hint_id_seq
 ALTER SEQUENCE public.hints_hint_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5151 (class 0 OID 0)
--- Dependencies: 237
 -- Name: hints_hint_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
 
@@ -156,7 +142,6 @@ ALTER SEQUENCE public.hints_hint_id_seq OWNED BY public.hints.hint_id;
 
 
 --
--- TOC entry 230 (class 1259 OID 16444)
 -- Name: levels; Type: TABLE; Schema: public; Owner: postgres
 --
 
@@ -172,7 +157,6 @@ CREATE TABLE public.levels (
 ALTER TABLE public.levels OWNER TO postgres;
 
 --
--- TOC entry 229 (class 1259 OID 16443)
 -- Name: levels_level_id_seq; Type: SEQUENCE; Schema: public; Owner: postgres
 --
 
@@ -188,8 +172,6 @@ CREATE SEQUENCE public.levels_level_id_seq
 ALTER SEQUENCE public.levels_level_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5152 (class 0 OID 0)
--- Dependencies: 229
 -- Name: levels_level_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
 
@@ -197,7 +179,6 @@ ALTER SEQUENCE public.levels_level_id_seq OWNED BY public.levels.level_id;
 
 
 --
--- TOC entry 228 (class 1259 OID 16424)
 -- Name: phases; Type: TABLE; Schema: public; Owner: postgres
 --
 
@@ -213,7 +194,6 @@ CREATE TABLE public.phases (
 ALTER TABLE public.phases OWNER TO postgres;
 
 --
--- TOC entry 227 (class 1259 OID 16423)
 -- Name: phases_phase_id_seq; Type: SEQUENCE; Schema: public; Owner: postgres
 --
 
@@ -229,8 +209,6 @@ CREATE SEQUENCE public.phases_phase_id_seq
 ALTER SEQUENCE public.phases_phase_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5153 (class 0 OID 0)
--- Dependencies: 227
 -- Name: phases_phase_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
 
@@ -238,7 +216,6 @@ ALTER SEQUENCE public.phases_phase_id_seq OWNED BY public.phases.phase_id;
 
 
 --
--- TOC entry 226 (class 1259 OID 16411)
 -- Name: subjects; Type: TABLE; Schema: public; Owner: postgres
 --
 
@@ -252,7 +229,6 @@ CREATE TABLE public.subjects (
 ALTER TABLE public.subjects OWNER TO postgres;
 
 --
--- TOC entry 225 (class 1259 OID 16410)
 -- Name: subjects_subject_id_seq; Type: SEQUENCE; Schema: public; Owner: postgres
 --
 
@@ -268,8 +244,6 @@ CREATE SEQUENCE public.subjects_subject_id_seq
 ALTER SEQUENCE public.subjects_subject_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5154 (class 0 OID 0)
--- Dependencies: 225
 -- Name: subjects_subject_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
 
@@ -277,7 +251,6 @@ ALTER SEQUENCE public.subjects_subject_id_seq OWNED BY public.subjects.subject_i
 
 
 --
--- TOC entry 236 (class 1259 OID 16509)
 -- Name: test_cases; Type: TABLE; Schema: public; Owner: postgres
 --
 
@@ -294,7 +267,6 @@ CREATE TABLE public.test_cases (
 ALTER TABLE public.test_cases OWNER TO postgres;
 
 --
--- TOC entry 235 (class 1259 OID 16508)
 -- Name: test_cases_test_case_id_seq; Type: SEQUENCE; Schema: public; Owner: postgres
 --
 
@@ -310,8 +282,6 @@ CREATE SEQUENCE public.test_cases_test_case_id_seq
 ALTER SEQUENCE public.test_cases_test_case_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5155 (class 0 OID 0)
--- Dependencies: 235
 -- Name: test_cases_test_case_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
 
@@ -319,7 +289,6 @@ ALTER SEQUENCE public.test_cases_test_case_id_seq OWNED BY public.test_cases.tes
 
 
 --
--- TOC entry 4937 (class 2604 OID 16492)
 -- Name: challenge_examples example_id; Type: DEFAULT; Schema: public; Owner: postgres
 --
 
@@ -327,7 +296,6 @@ ALTER TABLE ONLY public.challenge_examples ALTER COLUMN example_id SET DEFAULT n
 
 
 --
--- TOC entry 4934 (class 2604 OID 16467)
 -- Name: challenges challenge_id; Type: DEFAULT; Schema: public; Owner: postgres
 --
 
@@ -335,7 +303,6 @@ ALTER TABLE ONLY public.challenges ALTER COLUMN challenge_id SET DEFAULT nextval
 
 
 --
--- TOC entry 4940 (class 2604 OID 16533)
 -- Name: hints hint_id; Type: DEFAULT; Schema: public; Owner: postgres
 --
 
@@ -343,7 +310,6 @@ ALTER TABLE ONLY public.hints ALTER COLUMN hint_id SET DEFAULT nextval('public.h
 
 
 --
--- TOC entry 4933 (class 2604 OID 16447)
 -- Name: levels level_id; Type: DEFAULT; Schema: public; Owner: postgres
 --
 
@@ -351,7 +317,6 @@ ALTER TABLE ONLY public.levels ALTER COLUMN level_id SET DEFAULT nextval('public
 
 
 --
--- TOC entry 4932 (class 2604 OID 16427)
 -- Name: phases phase_id; Type: DEFAULT; Schema: public; Owner: postgres
 --
 
@@ -359,7 +324,6 @@ ALTER TABLE ONLY public.phases ALTER COLUMN phase_id SET DEFAULT nextval('public
 
 
 --
--- TOC entry 4931 (class 2604 OID 16414)
 -- Name: subjects subject_id; Type: DEFAULT; Schema: public; Owner: postgres
 --
 
@@ -367,7 +331,6 @@ ALTER TABLE ONLY public.subjects ALTER COLUMN subject_id SET DEFAULT nextval('pu
 
 
 --
--- TOC entry 4938 (class 2604 OID 16512)
 -- Name: test_cases test_case_id; Type: DEFAULT; Schema: public; Owner: postgres
 --
 
@@ -375,8 +338,6 @@ ALTER TABLE ONLY public.test_cases ALTER COLUMN test_case_id SET DEFAULT nextval
 
 
 --
--- TOC entry 5139 (class 0 OID 16489)
--- Dependencies: 234
 -- Data for Name: challenge_examples; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
@@ -575,8 +536,6 @@ COPY public.challenge_examples (example_id, challenge_id, example_number, sample
 
 
 --
--- TOC entry 5137 (class 0 OID 16464)
--- Dependencies: 232
 -- Data for Name: challenges; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
@@ -875,18 +834,594 @@ COPY public.challenges (challenge_id, level_id, question_number, title, descript
 
 
 --
--- TOC entry 5143 (class 0 OID 16530)
--- Dependencies: 238
 -- Data for Name: hints; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 COPY public.hints (hint_id, challenge_id, hint_number, hint_text) FROM stdin;
+1	1	1	A number can only be in one of three states. Think about how it compares with 0.
+2	1	2	Convert the input with int(), then use if / elif / else: check n > 0 first, then n < 0. Whatever is left must be zero.
+3	2	1	An even number can be divided by 2 with nothing left over.
+4	2	2	Use the modulus operator %. If n % 2 == 0 the number is Even, otherwise it is Odd. Remember that 0 is even.
+5	3	1	A number is divisible by 5 when dividing it by 5 leaves no remainder.
+6	3	2	Check n % 5 == 0 in an if statement and print the matching message. Make sure your text matches the expected output exactly, including capital letters.
+7	4	1	The number has to pass two divisibility checks at the same time.
+8	4	2	Join the conditions n % 3 == 0 and n % 5 == 0 with the keyword and. Checking n % 15 == 0 also works.
+9	5	1	Not every year divisible by 4 is a leap year. Century years such as 1900 follow an extra rule.
+10	5	2	A year is a leap year if it is divisible by 400, OR if it is divisible by 4 but not by 100. Build this with %, and, and or.
+11	6	1	Both numbers are on one line. input().split() gives you a list of strings that you can convert with int().
+12	6	2	Compare the two numbers with an if statement and print the bigger one. If they are equal, printing either one is correct.
+13	7	1	Start by assuming the first number is the largest, then check the other two against it.
+14	7	2	Store the first number in a variable such as largest. If the second number is bigger, update largest; then do the same with the third.
+15	8	1	Each temperature belongs to exactly one range, so one if / elif / else chain is enough.
+16	8	2	Check the highest range first: Hot, then Warm, and let else handle Cold. Use the exact boundary values given in the instructions.
+17	9	1	There are only five vowels: a, e, i, o, u. Do not forget that the input could be an uppercase letter.
+18	9	2	Convert the character with .lower(), then use the in keyword to check whether it appears in the string of vowels.
+19	10	1	Python strings have built-in methods that tell you what kind of character you have.
+20	10	2	Try ch.isupper(), ch.islower() and ch.isdigit() in an if / elif chain. If none of them is true, it is a Special Character.
+21	11	1	Three lengths can only make a triangle if no side is too long compared with the other two.
+22	11	2	Check that the sum of every pair of sides is greater than the third side: a + b > c, a + c > b and b + c > a. All three must be true.
+23	12	1	The type depends on how many sides are equal: all three, exactly two, or none.
+24	12	2	Check the all-equal case first (a == b and b == c), then check whether any one pair is equal using or. If neither is true, it is scalene.
+25	13	1	Each mark falls into exactly one grade band, so one if / elif / else chain is enough.
+26	13	2	Start with the highest band (90 and above is A) and work downwards. Because elif stops at the first match, each check only needs a lower limit.
+27	14	1	If a is a multiple of b, dividing a by b leaves no remainder. Remember the relationship can go either way.
+28	14	2	Use % in both directions: a % b == 0 or b % a == 0. Joining the two checks with or covers both orders.
+29	15	1	Split the 24 hours into four ranges and decide which greeting belongs to each one.
+30	15	2	Use range checks such as 5 <= hour <= 11 for each greeting. Night wraps past midnight (21 to 4), so let the final else handle it.
+31	16	1	There is a single cut-off age. Think about whether someone who is exactly 18 can vote.
+32	16	2	Use one if / else with age >= 18. Using > instead of >= is a common mistake that fails the age-18 case.
+33	17	1	Work out separately whether each number is even, then compare the two results.
+34	17	2	Use % 2 on each number. If both remainders are 0 they are both even; if both are 1 they are both odd; any other mix means one of each.
+35	18	1	Python can compare letters directly: earlier letters in the alphabet count as smaller.
+36	18	2	Use a chained comparison so the letter is greater than or equal to a and less than or equal to m. If that is false, the letter is in the n to z range.
+37	19	1	Seven numbers map to seven fixed names. Instead of seven if statements, think about storing the names in order.
+38	19	2	Put the day names in a list starting with Monday. Because list indexes start at 0, use the day number minus 1 as the index.
+39	20	1	Months come in only three lengths: 31 days, 30 days, and February with 28.
+40	20	2	Group the months: 4, 6, 9 and 11 have 30 days and month 2 has 28. Use the in keyword with a list to check a group, and everything else has 31.
+41	21	1	First separate the number into its three digits, then compare them with each other.
+42	21	2	Use // 100 for the first digit, (n // 10) % 10 for the middle and % 10 for the last. The digits are distinct only if no pair of them is equal.
+43	22	1	Pull out the three digits first, then compare the middle one with the other two.
+44	22	2	The middle digit is the largest if it is greater than both the first and last digits, and the smallest if it is less than both. Otherwise print Neither.
+45	23	1	For a 4-digit number, the first digit is in the thousands place and the last digit is in the ones place.
+46	23	2	Use n // 1000 to get the first digit and n % 10 to get the last, then compare them with ==.
+47	24	1	You can tell how many digits a number has by checking which range it falls in.
+48	24	2	Work with abs(n) so negative numbers behave the same. Below 10 is single-digit, below 100 is double-digit, and anything larger is multi-digit.
+49	25	1	There are two separate conditions here, and either one is enough to answer Yes.
+50	25	2	n % 7 == 0 checks for a multiple of 7, and n % 10 == 7 checks the last digit. Join the two checks with or.
+51	26	1	The quadrant depends only on whether x and y are positive or negative.
+52	26	2	First: x > 0 and y > 0. Second: x < 0 and y > 0. Third: both negative. Fourth: x > 0 and y < 0. Check each pair with and.
+53	27	1	Every one of the notes (2000, 500 and 100) is a multiple of 100. What does that tell you about any amount they can make?
+54	27	2	Any amount that is a multiple of 100 can be paid exactly using these notes, so checking amount % 100 == 0 is enough.
+55	28	1	The square brackets mean both 100 and 999 are included in the range.
+56	28	2	Use a chained comparison such as 100 <= n <= 999. Using < instead of <= would wrongly exclude the edge values.
+57	29	1	The three angles inside any triangle always add up to the same total.
+58	29	2	The angles add up to 180 degrees, so subtract the two given angles from 180.
+59	30	1	Without a square root function, try numbers one by one and square each of them.
+60	30	2	Start i at 0 and keep increasing it while i * i is less than n. When the loop stops, check whether i * i equals n exactly.
+61	31	1	Python strings have built-in methods that can test whether a character is a letter or a digit.
+62	31	2	Check ch.isalpha() first, then ch.isdigit() with elif. If neither is true, print Neither.
+63	32	1	A number divisible by both 3 and 5 is also divisible by each one separately, so the order of your checks matters.
+64	32	2	Check for divisibility by both 3 and 5 first (or by 15), then 3, then 5. If none match, print the number itself.
+65	33	1	The median is the number that is neither the biggest nor the smallest of the three.
+66	33	2	One approach is to add all three numbers and subtract max() and min(). Another is to put them in a list, sort it, and take the middle item.
+67	34	1	In 24-hour time, the hour alone tells you whether it is morning or afternoon. The minutes do not change the answer.
+68	34	2	Read the hours and minutes from one line. Hours 0 to 11 are AM and hours 12 to 23 are PM, so one if / else on the hour is enough.
+69	35	1	Both conditions must be true at the same time. Note that 5 L means 5 lakh rupees.
+70	35	2	Write 5 lakh as 500000 and check age > 18 and income > 500000 joined with and. Both are strict greater-than checks.
+71	36	1	There are really three conditions here: the first number is positive, the second is positive, and their total is under 100.
+72	36	2	Combine a > 0, b > 0 and a + b < 100 with and. If any one of them is false, the answer is No.
+73	37	1	There are only ten possible digits, each with a fixed word. Think about storing the words in order.
+74	37	2	Make a list of the words from Zero to Nine. The digit itself can be used directly as the list index.
+75	38	1	Days 1 to 7 split into two groups. Which day numbers are the weekend?
+76	38	2	With 1 as Monday, days 6 and 7 are the weekend. Check whether the number is 6 or more (or in a list of 6 and 7), and treat the rest as weekdays.
+77	39	1	Each slab only charges for the units inside that slab, not for all the units at the higher rate.
+78	39	2	If units are 100 or fewer, multiply by 5. For 101 to 200, charge 100 * 5 plus the extra units above 100 at 7. Above 200, add the full first two slabs and charge the rest at 10.
+79	40	1	There are two rules to check: the length, and whether at least one character is a digit.
+80	40	2	Use len(password) >= 8 for the length. For the digit, loop through the characters and use .isdigit() to set a flag when you find one. Both rules must pass.
+81	41	1	A point is on an axis when one of its coordinates is zero. Think about what it means when both are zero.
+82	41	2	Check the origin first (x == 0 and y == 0). Then y == 0 means the X-axis and x == 0 means the Y-axis. Order matters because the origin also has a zero x and y.
+83	42	1	In a right-angled triangle, the square of the longest side equals the sum of the squares of the other two. The numbers may come in any order.
+84	42	2	Put the three numbers in a list and sort it so the largest is last. Then check whether a*a + b*b == c*c.
+85	43	1	A date is valid only if the month is between 1 and 12 and the day fits within that month.
+86	43	2	First check 1 <= month <= 12. Then work out the maximum days for that month (30, 31, or 28 for February) and check 1 <= day <= that maximum.
+87	44	1	Both hands move. The hour hand does not jump from one hour to the next; it moves a little every minute.
+88	44	2	The minute hand moves 6 degrees per minute. The hour hand moves 30 degrees per hour plus 0.5 degrees per minute. Find the difference, then take the smaller of that and 360 minus it.
+89	45	1	In an arithmetic progression, the gap between neighbouring numbers is always the same.
+90	45	2	Check whether b - a equals c - b. If the two differences match, the numbers are in AP.
+91	46	1	In a geometric progression, each number is the previous one multiplied by the same ratio.
+92	46	2	Instead of dividing (which can cause decimal or zero errors), check whether b * b equals a * c.
+93	47	1	Separate the 3-digit number into its first, middle and last digits.
+94	47	2	Use // 100 for the first digit, (n // 10) % 10 for the middle and % 10 for the last. Then check whether first + last == middle.
+95	48	1	You need two running totals while going through the digits: one for the sum and one for the product.
+96	48	2	Start the sum at 0 and the product at 1. In a while loop, take n % 10, update both totals, then do n //= 10. Compare the two at the end.
+97	49	1	When comparing dates in the same year, the month decides first. The day only matters if the months are equal.
+98	49	2	Compare the months first. If they are equal, compare the days. If both are equal, the dates are the same.
+99	50	1	Years 1901 to 2000 belong to the 20th century, so the year 2000 is the last year of its century, not the first of the next.
+100	50	2	The century is (year + 99) // 100. For the suffix, use st, nd or rd for numbers ending in 1, 2 or 3, except 11, 12 and 13, which use th like everything else.
+101	51	1	Instead of writing ten print statements, use a loop that repeats the print for you.
+102	51	2	Use for i in range(1, 11). The end value of range() is not included, so you need 11 to reach 10.
+103	52	1	The even numbers go up in steps of 2, starting from 2.
+104	52	2	range() takes a third value, the step. range(2, 101, 2) gives every even number up to 100. You could also loop over all numbers and test % 2 == 0.
+105	53	1	The odd numbers start at 1 and also go up in steps of 2.
+106	53	2	Use range(1, 100, 2) to get 1, 3, 5 and so on up to 99, printing each one on its own line.
+107	54	1	range() can count backwards if you give it a negative step.
+108	54	2	Use range(10, 0, -1). The end value 0 is not included, so the loop stops after printing 1.
+109	55	1	Loop i from 1 to 10 and print one line of the table for each value of i.
+110	55	2	Use an f-string so each line looks exactly like 5 x 1 = 5, with spaces around x and =. Calculate n * i inside the f-string.
+111	56	1	Keep a running total that starts at 0 and grows as you loop through the numbers.
+112	56	2	Loop i over range(1, n + 1) and add each i to the total. Print the total once, after the loop ends.
+113	57	1	Only the even numbers from 1 to n should be added to the total.
+114	57	2	Loop over range(2, n + 1, 2), or loop over every number and add it only when i % 2 == 0. If n is 1 the answer is 0.
+115	58	1	Only the odd numbers from 1 to n should be added to the total.
+116	58	2	Loop over range(1, n + 1, 2) and add each number to a total that starts at 0.
+117	59	1	A factorial multiplies all the numbers from 1 up to n together.
+118	59	2	Start a result variable at 1, not 0, then multiply it by each i in range(1, n + 1). Starting at 1 also makes 0! come out as 1.
+119	60	1	You can peel off the last digit of a number with % 10 and remove it with // 10.
+120	60	2	Start the product at 1. While n > 0, multiply the product by n % 10, then do n //= 10. Any zero digit makes the whole product 0.
+121	61	1	Each time you divide a number by 10 with //, it loses one digit. Count how many times you can do that.
+122	61	2	Use a while loop: add 1 to a counter and do n //= 10 until n becomes 0. Treat 0 as a special case, because it has 1 digit but the loop would not run.
+123	62	1	Take digits off the end of the number one at a time and build a new number from them.
+124	62	2	Start rev at 0. In a loop, do rev = rev * 10 + n % 10, then n //= 10. Leading zeros disappear on their own, so 1200 becomes 21.
+125	63	1	A palindrome number reads the same forwards and backwards. Reversing it is the key step.
+126	63	2	Save a copy of the original number before reversing, because the loop changes n. Then compare the reversed number with the saved copy.
+127	64	1	Use % 10 to get the last digit and // 10 to remove it, repeating until nothing is left.
+128	64	2	Start a total at 0. While n > 0, add n % 10 to the total, then do n //= 10. Print the total after the loop.
+129	65	1	First find how many digits the number has, because each digit is raised to that power.
+130	65	2	Count the digits (len(str(n)) works). Then loop through the digits, add digit ** count to a total, and compare the total with the original number.
+131	66	1	A perfect number equals the sum of its factors, not counting the number itself.
+132	66	2	Loop i from 1 to n - 1 and add i to a total whenever n % i == 0. If the total equals n, it is perfect.
+133	67	1	Use two loops: an outer loop goes through the numbers 2 to 100, and an inner loop tests each one for factors.
+134	67	2	For each number, check whether any value from 2 up to the number minus 1 divides it. Use a flag (or for...else) and print the number only when no divisor is found. Start from 2, because 1 is not prime.
+135	68	1	A prime number has exactly two factors: 1 and itself. Numbers below 2 are never prime.
+136	68	2	Handle n < 2 first. Then loop i from 2 while i * i <= n; if n % i == 0 it is Not Prime, so you can break. If the loop finds nothing, it is Prime.
+137	69	1	Each Fibonacci number is the sum of the two before it, and the series starts 0, 1.
+138	69	2	Keep two variables a = 0 and b = 1. Repeat n times: print a, then update both with a, b = b, a + b.
+139	70	1	Generate the first n terms exactly as in the Fibonacci series question, but add them up instead of printing them.
+140	70	2	Use a, b = 0, 1 and a total of 0. Repeat n times: add a to the total, then do a, b = b, a + b. Print the total at the end.
+141	71	1	Loop through each number from 1 to n and print its square on its own line.
+142	71	2	Use for i in range(1, n + 1) and print i * i (or i ** 2) inside the loop.
+143	72	1	This is like printing squares, but each number is multiplied by itself three times.
+144	72	2	Loop i over range(1, n + 1) and print i ** 3 on each line.
+145	73	1	Read a and b from one line, then check every number between them, including both ends.
+146	73	2	Loop over range(a, b + 1) and print the number only when i % 7 == 0. The + 1 makes sure b itself is checked.
+147	74	1	The GCD is the largest number that divides both numbers with no remainder. It can never be bigger than the smaller number.
+148	74	2	Loop i from 1 up to min(a, b). Whenever a % i == 0 and b % i == 0, store i. The last value stored is the GCD.
+149	75	1	The LCM is the smallest number that both numbers divide into evenly. It is at least as big as the larger number.
+150	75	2	Start with the larger number and keep adding it to itself until the result is also divisible by the smaller number. Alternatively, use LCM = a * b // GCD.
+151	76	1	A factor divides the number with no remainder. Test every candidate from 1 up to the number itself.
+152	76	2	Loop i over range(1, n + 1) and print i whenever n % i == 0. Looping upwards prints the factors in ascending order.
+153	77	1	Find all the factors as in the previous question, but add them up instead of printing them. Include the number itself.
+154	77	2	Start a total at 0 and loop i from 1 to n. Add i to the total when n % i == 0, then print the total after the loop.
+155	78	1	For each digit, you need its factorial. Add all those factorials together and compare the total with the original number.
+156	78	2	Save a copy of n. Loop through the digits with % 10 and // 10; for each digit, calculate its factorial with an inner loop and add it to a total. Compare the total with the copy.
+157	79	1	In an AP, each term is the previous term plus the common difference d.
+158	79	2	Read a, d and n from one line. Start term at a and repeat n times: print term, then add d to it. Note that d can be negative.
+159	80	1	In a GP, each term is the previous term multiplied by the common ratio r.
+160	80	2	Read a, r and n from one line. Start term at a and repeat n times: print term, then multiply it by r.
+161	91	1	This one needs no input and no loop. A single print statement is enough.
+162	91	2	Pass a string containing just one * to print(). Make sure there are no extra spaces inside the quotes.
+163	92	1	All four stars must appear on the same line, with no spaces between them.
+164	92	2	In Python you can repeat a string by multiplying it, so a single star multiplied by 4 gives four stars in a row.
+165	93	1	This is the same idea as printing four stars, but the count comes from the input.
+166	93	2	Multiply a single star string by n and print it. If you use a loop instead, add end="" to print() so the stars stay on one line.
+167	94	1	A square has n rows, and every row contains n stars.
+168	94	2	Use a loop that runs n times, and in each pass print a row made of n stars (a star string multiplied by n).
+169	95	1	Each row has one more star than the row above it: 1, then 2, then 3, and so on.
+170	95	2	Loop i from 1 to n and print i stars on row i. The loop variable tells you how many stars that row needs.
+171	96	1	Each row is pushed to the right with spaces before the stars. Count how many spaces each row needs.
+172	96	2	On row i (from 1 to n), print n - i spaces followed by i stars. Join the two strings before printing, and do not add spaces after the stars.
+173	97	1	The row lengths 2, 4, 6, 8 and 10 increase by 2 each time.
+174	97	2	Use range(2, 11, 2) and print that many stars on each row.
+175	98	1	The row lengths 1, 3, 5, 7 and 9 also increase by 2, but start from 1.
+176	98	2	Use range(1, 10, 2) and print that many stars on each row.
+177	99	1	Each row has an odd number of stars (1, 3, 5, ...) and some spaces in front to centre it.
+178	99	2	On row i, print n - i spaces followed by 2 * i - 1 stars. Do not add spaces after the stars.
+179	100	1	Each row is built from stars and spaces that alternate. Check the instructions for the exact layout of the rows.
+180	100	2	Build each row one position at a time, choosing a star or a space based on whether the position is even or odd (for a checkerboard, use the row number too). Use rstrip() to remove any trailing space before printing.
+181	81	1	For every number from 1 to 100, work out the sum of its digits, then check whether that sum is even.
+182	81	2	Inside the loop, copy i into a temporary variable and add up its digits with % 10 and // 10. Print i if the digit sum % 2 == 0. Do not change i itself.
+183	82	1	You only need to print a count, not the numbers themselves.
+184	82	2	Loop from 1 to 500 and add 1 to a counter when i % 7 == 0 and i % 5 != 0. Print the counter after the loop.
+185	83	1	Check each number from 1 to 500 and print it only if it reads the same forwards and backwards.
+186	83	2	An easy way to test a number is to convert it to a string with str() and compare it with its reverse using slicing [::-1]. Single-digit numbers count as palindromes.
+187	84	1	For each number from 1 to 100, add up its digits and test the total.
+188	84	2	Calculate the digit sum with a small inner loop (or by converting to a string), then print the number if the digit sum % 3 == 0.
+189	85	1	Go through the digits one at a time and keep track of the smallest and largest seen so far.
+190	85	2	Start smallest at 9 and largest at 0, then update both for each digit using % 10 and // 10. Treat an input of 0 separately, because the loop would not run.
+191	86	1	Python can show any number in binary, and you can count the 1s in that binary text.
+192	86	2	bin(i) gives the binary form as a string. Use its count method to count the 1 characters, and print i when that count is even.
+193	87	1	Each row shows one value, which depends on the row number.
+194	87	2	Loop i from 1 to n and print i * i on each line.
+195	88	1	Each factorial is the previous factorial multiplied by the next number, so you do not need to restart the calculation for every row.
+196	88	2	Keep a variable fact that starts at 1. In a loop from 1 to n, multiply fact by i and print it straight away.
+197	89	1	You need two separate totals: one for the odd digits and one for the even digits.
+198	89	2	Loop through the digits with % 10 and // 10. If digit % 2 == 0, add it to the even total; otherwise add it to the odd total. Print both with their labels.
+199	90	1	All five numbers are on one line. Split them into a list first, then loop through it.
+200	90	2	Inside the loop, if the number is 0, use continue to skip straight to the next one. Otherwise add it to the total, and print the total after the loop.
+201	101	1	A recursive function calls itself with a smaller value and stops at a base case. Here the base case is when n reaches 0.
+202	101	2	Make the recursive call with n - 1 first, then print n. Because the printing happens after the call returns, the numbers come out in increasing order.
+203	102	1	This is the mirror of printing 1 to n. The order of two lines inside the function decides the direction.
+204	102	2	Print n first, then call the function with n - 1. Stop when n is 0.
+205	103	1	Recurse through every number from n down to 1, but only print the numbers that pass a test.
+206	103	2	Call the function with n - 1 first, then print n only if n % 2 == 0. Printing after the call keeps the output in increasing order.
+207	104	1	Use the same structure as printing even numbers, but change the test.
+208	104	2	Recurse with n - 1 first, then print n only if n % 2 == 1. Stop when n reaches 0.
+209	105	1	The sum up to n is n plus the sum up to n - 1. That smaller problem is the recursive step.
+210	105	2	Return 0 when n is 0. Otherwise return n + the function called with n - 1. Print the returned value once, outside the function.
+211	106	1	n! is n multiplied by (n - 1)!, so each call can hand the smaller problem to the next one.
+212	106	2	Return 1 when n is 0 or 1. Otherwise return n * the function called with n - 1.
+213	107	1	x to the power n is x multiplied by x to the power n - 1.
+214	107	2	Return 1 when n is 0, because any number to the power 0 is 1. Otherwise return x * the function called with x and n - 1.
+215	108	1	Each Fibonacci number is the sum of the two before it, so the function needs to call itself twice.
+216	108	2	Use two base cases: return 0 when n is 0 and 1 when n is 1. Otherwise return fib(n - 1) + fib(n - 2).
+217	109	1	First write a recursive function that returns a single Fibonacci number, then use it to build the series.
+218	109	2	With a recursive fib(i) where fib(0) = 0 and fib(1) = 1, print fib(i) for each i from 0 to n - 1, one per line.
+219	110	1	The sum of the digits is the last digit plus the sum of the digits that remain.
+220	110	2	Return 0 when n is 0. Otherwise return n % 10 + the function called with n // 10.
+221	111	1	Removing the last digit leaves a smaller number with one digit fewer. Count how many times you can do that.
+222	111	2	Use n < 10 as the base case and return 1, which also makes 0 count as one digit. Otherwise return 1 + the function called with n // 10.
+223	112	1	Reversing needs to remember the part already built, so it helps to pass an extra value along with each call.
+224	112	2	Use a second parameter rev that starts at 0. If n is 0, return rev. Otherwise call the function with n // 10 and rev * 10 + n % 10.
+225	113	1	A number is a palindrome if it equals its own reverse. You can reuse the idea from the recursive reverse question.
+226	113	2	Write a recursive helper that returns the reversed number, then compare its result with the original n to decide the output.
+227	114	1	The product of the digits is the last digit multiplied by the product of the remaining digits.
+228	114	2	When n < 10, return n itself. Otherwise return n % 10 * the function called with n // 10.
+229	115	1	Euclid noticed that the GCD of a and b is the same as the GCD of b and the remainder of a divided by b.
+230	115	2	If b is 0, return a. Otherwise return the function called with b and a % b. The numbers shrink quickly until b reaches 0.
+231	116	1	Dividing by 2 again and again gives the binary digits as remainders, but they come out from last to first.
+232	116	2	When n < 2, return it as a string. Otherwise return the function called with n // 2, joined with str(n % 2) at the end. Doing the recursive call first fixes the order.
+233	117	1	Keep a list of words from zero to nine, so the digit itself can be used as the index.
+234	117	2	Handle the digits before the last one by calling the function with n // 10 first, then add the word for n % 10. Build one string with single spaces between the words.
+235	118	1	The nth even number is 2 * n. The sum of the first n even numbers is that number plus the sum of the first n - 1.
+236	118	2	Return 0 when n is 0. Otherwise return 2 * n + the function called with n - 1.
+237	119	1	The nth odd number is 2 * n - 1. Use the same pattern as the even-number sum.
+238	119	2	Return 0 when n is 0. Otherwise return (2 * n - 1) + the function called with n - 1.
+239	120	1	Pascal's relation says nCr equals (n - 1)C(r - 1) + (n - 1)Cr. Each call splits into two smaller problems.
+240	120	2	Use base cases: return 1 when r is 0 or when r equals n. Otherwise return the sum of the two smaller calls from Pascal's relation.
+241	121	1	A line of n stars is one star followed by a line of n - 1 stars.
+242	121	2	Write a function that returns a string: an empty string when n is 0, otherwise a star joined with the result for n - 1. Print the returned string once.
+243	122	1	A square is n rows that all look the same. Recursion can handle the rows, and each row is n stars.
+244	122	2	Use a function that takes the number of rows left. Print one row of n stars, then call itself with rows - 1, and stop at 0.
+245	123	1	The first row has 1 star and the last row has n stars. Think about whether to print before or after the recursive call.
+246	123	2	Call the function with n - 1 first, then print n stars. The smaller rows finish printing before the bigger ones, so the triangle grows downwards.
+247	124	1	This time the first row has n stars and each row below has one fewer.
+248	124	2	Print n stars first, then call the function with n - 1. Stop when n reaches 0.
+249	125	1	Row i shows the numbers 1 to i. Recursion can handle the rows, and each row is a simple sequence.
+250	125	2	Call the function with n - 1 first, then print row n. Build that row by joining the numbers 1 to n with single spaces.
+251	126	1	A reverse triangle starts with the widest row (n stars) and shrinks by one each line.
+252	126	2	Print n stars, then call the function with n - 1. The base case is n equal to 0, where nothing is printed.
+253	127	1	Replace the usual loop from 1 to 10 with a function that calls itself with the next multiplier.
+254	127	2	Use a function with n and i. Stop when i is greater than 10; otherwise print n x i = n * i in the required format, then call with i + 1.
+255	128	1	One recursive function can print on the way down into the calls and again on the way back out.
+256	128	2	Use a function with i that starts at 1. If i > n, stop. Otherwise print i, call with i + 1, then print i again. The second print happens in reverse order.
+257	129	1	Each line shows the series up to some number and its running sum, so each step depends on the step before it.
+258	129	2	Let the function handle 1 to n - 1 first by calling itself, and return the sum so far. Then print the line for n using that sum plus n, and return the new sum.
+259	130	1	Row i shows the first i letters of the alphabet, so the rows grow just like a star triangle.
+260	130	2	Call the function with n - 1 first, then print row n. Build the row by slicing the uppercase alphabet string up to n characters, or by using chr(65 + k) in a loop.
+261	131	1	Split the string into its first character and the rest. Reversing the rest and putting the first character at the end gives the full reverse.
+262	131	2	If the string is empty, return it. Otherwise return the function called with s[1:], followed by s[0].
+263	132	1	A string is a palindrome if its first and last characters match and the part in between is also a palindrome.
+264	132	2	If the length is 0 or 1, return True. If s[0] differs from s[-1], return False. Otherwise call the function with s[1:-1].
+265	133	1	Check the first character, then let the recursive call count the vowels in the rest of the string.
+266	133	2	Return 0 for an empty string. Otherwise add 1 if s[0].lower() is in the vowel string (0 if not) to the function called with s[1:].
+267	134	1	Look at the first character: keep it if it is not a space, and handle the rest of the string recursively.
+268	134	2	Return an empty string for empty input. If s[0] is a space, return the result for s[1:] alone; otherwise return s[0] joined with the result for s[1:].
+269	135	1	Read the string from line 1, and the old and new characters from line 2. Then decide what to do with the first character before recursing.
+270	135	2	If s[0] equals the old character, use the new one; otherwise keep s[0]. Join it with the function called on s[1:]. Return an empty string when s is empty.
+271	136	1	Read the string from line 1 and the character to remove from line 2. The structure is the same as removing spaces.
+272	136	2	If s[0] matches the character, skip it and return the result for s[1:]; otherwise keep s[0] in front of that result. Stop at an empty string.
+273	137	1	Print the first character, then let the recursive call print the rest.
+274	137	2	If the string is empty, stop. Otherwise print s[0] on its own line, then call the function with s[1:].
+275	138	1	If you print after the recursive call instead of before it, the characters come out in reverse order.
+276	138	2	Call the function with s[1:] first, then print s[0] with end="" so everything stays on one line. Print a newline after the first call returns.
+277	139	1	Convert one character at a time: the first character now, and the rest through the recursive call.
+278	139	2	Return an empty string for empty input. Otherwise return s[0].upper() joined with the function called on s[1:]. Non-letters are not changed by upper().
+279	140	1	You need two counts. A recursive function can return both at once as a pair, or you can write two small recursive functions.
+280	140	2	For each first character, skip it if it is not a letter (use isalpha()). Otherwise check whether its lowercase form is a vowel, add 1 to the matching count, and combine with the counts returned for s[1:].
+281	141	1	The input has two lines: the count n on the first line, and the n numbers on the second line.
+282	141	2	Read n with int(input()), then make the list with list(map(int, input().split())). To print the list on one line with spaces, use print(*arr).
+283	142	1	Keep a running total and add each element to it as you go through the list.
+284	142	2	Start total at 0 and use for x in arr to add every x. The built-in sum(arr) gives the same answer, but try the loop first.
+285	143	1	The average is the total of the elements divided by how many elements there are.
+286	143	2	Divide the sum by n, then print the result rounded to 2 decimal places with an f-string such as f"{avg:.2f}".
+287	144	1	Go through the list and remember the biggest value seen so far.
+288	144	2	Start with the first element, arr[0], not 0, because every number could be negative. Update it whenever you find a larger element.
+289	145	1	Go through the list and remember the smallest value seen so far.
+290	145	2	Start with arr[0] and update it whenever an element is smaller. Starting with 0 would give the wrong answer when all values are positive.
+291	146	1	You need three separate counters, one for each kind of number.
+292	146	2	For each element, use if / elif / else to add 1 to the positive, negative or zero counter. Print the three labelled lines at the end.
+293	147	1	Each element is either even or odd, so two counters are enough.
+294	147	2	Use x % 2 == 0 to decide which counter to increase. In Python this also works correctly for negative numbers, and 0 counts as even.
+295	148	1	Instead of remembering only the largest value, also remember where in the list it was found.
+296	148	2	Loop with range(n) so you have the index i. When arr[i] is strictly greater than the current maximum, update both the maximum and its index. Using > keeps the first index when values tie.
+297	149	1	Track the position of the smallest value, not just the value itself.
+298	149	2	Start with index 0. When arr[i] is strictly less than the value at the saved index, save i instead. Indexes start from 0.
+299	150	1	Read n, the list of numbers, and then k from a third line. Only some elements will be printed.
+300	150	2	Collect the elements with x > k into a new list, then print that list on one line with spaces. Elements equal to k are not included.
+301	151	1	Read n, the list, and then x from the third line. Check each element to see whether it matches x.
+302	151	2	Loop through the list and set a found flag to True when an element equals x (you can break early). Print Found or Not Found from the flag after the loop.
+303	152	1	Go through every element and count how many of them equal x.
+304	152	2	Start a counter at 0 and add 1 each time an element == x. If x never appears, the answer is simply 0.
+305	153	1	You need the position (index) of the first match, so loop using indexes rather than values.
+306	153	2	Start the answer at -1. Loop i over range(n), and when arr[i] == x, store i and break straight away so later matches do not overwrite it.
+307	154	1	This time you want the last position where x appears. Think about which direction to search, or whether to stop early.
+308	154	2	Start the answer at -1 and loop forwards without breaking, updating it every time arr[i] == x, so the final value is the last match. Looping backwards and breaking on the first match also works.
+309	155	1	The elements are unique if no value appears twice. Compare each element with the ones after it.
+310	155	2	Use two nested loops (i, then j from i + 1) and stop as soon as arr[i] == arr[j]. Another approach is to compare len(set(arr)) with n.
+311	156	1	Only some elements should be added to the total. Decide for each one whether it is even.
+312	156	2	Add x to the total only when x % 2 == 0. Negative even numbers count too.
+313	157	1	Add only the odd elements. Remember that the array can contain negative numbers.
+314	157	2	Test with x % 2 != 0 rather than x % 2 == 1, so the check stays correct for negative odd numbers in other languages as well. Python handles both, but != 0 is the safer habit.
+315	158	1	Write a small helper function that decides whether one number is prime, then use it on each element.
+316	158	2	In the helper, return False for any number below 2, then test divisors from 2 while i * i <= the number. Count the elements for which the helper returns True.
+317	159	1	An element counts only if it passes both divisibility checks.
+318	159	2	Add 1 to a counter when x % 3 == 0 and x % 5 == 0 (or x % 15 == 0). Note that 0 is divisible by every number, so it counts.
+319	160	1	For each element, check whether some whole number multiplied by itself gives that element.
+320	160	2	Skip negative numbers. For each element, start i at 0 and increase it while i * i is less than the element; it is a perfect square if i * i equals it at the end. 0 and 1 are perfect squares.
+321	161	1	Build a brand-new list instead of changing the original one.
+322	161	2	Start with an empty list and append x * x for every element. Print the new list on one line with spaces.
+323	162	1	The new list keeps only some of the elements, in their original order.
+324	162	2	Start with an empty list and append x only when x % 2 == 0. Print the result with spaces between the numbers.
+325	163	1	Change the list in place: go to each position and check the value stored there.
+326	163	2	Loop i over range(n), and if arr[i] < 0 set arr[i] = 0. Changing the loop variable in for x in arr would not update the list.
+327	164	1	Every element gets replaced by either 1 or 0, depending on whether it is even.
+328	164	2	Loop over the indexes and set arr[i] to 1 when arr[i] % 2 == 0, otherwise to 0. Then print the updated list.
+329	165	1	Only two positions change: index 0 and the last index.
+330	165	2	The last index is n - 1 (or -1). Python lets you swap in one line with a, b = b, a. With a single element, the swap leaves the list unchanged.
+331	166	1	Swap elements from the two ends, moving inwards until you reach the middle.
+332	166	2	Loop i from 0 to n // 2 - 1 and swap arr[i] with arr[n - 1 - i]. Stopping at the middle avoids swapping everything back again.
+333	167	1	Every element moves one place to the left, and the first element goes to the end.
+334	167	2	Save arr[0] in a variable, shift each element left with arr[i] = arr[i + 1] for i from 0 to n - 2, then put the saved value in the last position.
+335	168	1	Every element moves one place to the right, and the last element comes to the front.
+336	168	2	Save the last element, then shift elements right starting from the end (arr[i] = arr[i - 1] for i from n - 1 down to 1), and finally put the saved value at index 0.
+337	169	1	Work in pairs: positions 0 and 1, then 2 and 3, and so on.
+338	169	2	Loop i over range(0, n - 1, 2) and swap arr[i] with arr[i + 1]. If n is odd, the last element has no partner and stays where it is.
+339	170	1	Copying manually means building a second list one element at a time, without using copy() or slicing.
+340	170	2	Create an empty list and append each element of the original in a loop. Then print the new list on one line with spaces.
+341	171	1	Two arrays are equal only if they have the same length and the same value at every position.
+342	171	2	First compare the lengths; if they differ, the answer is Not Equal. Otherwise compare A[i] with B[i] for every i and stop at the first mismatch.
+343	172	1	Order does not matter here, but how many times each value appears does. Think about putting both arrays into the same order first.
+344	172	2	Sort copies of both arrays with sorted(), then compare the two sorted lists. If they match exactly, the arrays contain the same elements.
+345	173	1	The merged array is simply all of array A followed by all of array B.
+346	173	2	Create an empty list, append every element of A, then every element of B. Print the result on one line with spaces.
+347	174	1	A common element appears in both arrays. Go through A and check whether each value is also in B.
+348	174	2	For each x in A, add it to the result if x is in B and is not already in the result. That keeps each value once and in the order of A.
+349	175	1	There are two groups: values in A but not in B, and values in B but not in A.
+350	175	2	First go through A and keep the values not in B, then go through B and keep the values not in A. Skip any value already added, so each appears once.
+351	176	1	Count each shared value only once, even if it repeats in either array.
+352	176	2	Build the list of distinct common values (as in the common-elements question), then print its length. Converting both arrays to sets and intersecting them also works.
+353	177	1	Pair up elements at the same position: A[0] with B[0], A[1] with B[1], and so on.
+354	177	2	Loop i over range(n) and append A[i] + B[i] to a new list. Print the new list on one line.
+355	178	1	This works the same way as the element-wise sum, but you multiply the pairs instead of adding them.
+356	178	2	Loop over the indexes and append A[i] * B[i] to a result list. Python integers do not overflow, so large products are fine.
+357	179	1	For every distinct value, you need to know how many times it appears in the array.
+358	179	2	Keep a list of values already printed. For each element in order, if it has not been printed yet, count it with arr.count(x) or a loop and print it as value: count.
+359	180	1	A value qualifies if its count in the array is 2 or more. Each such value should be printed only once.
+360	180	2	Go through the array in order. If arr.count(x) > 1 and x is not already in your result list, add it. Print the result on one line.
+361	181	1	An array is in ascending order if no element is smaller than the one just before it.
+362	181	2	Compare each arr[i] with arr[i + 1] for i from 0 to n - 2. If any arr[i] > arr[i + 1], it is Not Sorted. Equal neighbours are allowed.
+363	182	1	In descending order, no element is bigger than the one just before it.
+364	182	2	Compare neighbours: if any arr[i] < arr[i + 1], print Not Sorted. If the loop finishes without finding one, print Sorted.
+365	183	1	The second largest must be a different value from the largest, even if the largest appears more than once.
+366	183	2	Find the maximum first. Then find the largest element that is strictly less than that maximum. Sorting and taking index -2 fails when the largest value repeats.
+367	184	1	The second smallest must be different from the smallest value, even if the smallest repeats.
+368	184	2	Find the minimum, then search for the smallest element that is strictly greater than it.
+369	185	1	Find the largest and smallest elements, then subtract one from the other.
+370	185	2	Track both while looping, starting each from arr[0]. Print largest - smallest. If all elements are equal, the answer is 0.
+371	186	1	Start from the total of all the elements and take away the two extreme values.
+372	186	2	Compute sum(arr) - max(arr) - min(arr). This removes exactly one copy of the largest and one copy of the smallest, even if they repeat.
+373	187	1	Check every pair of different positions once, so a pair is never counted twice.
+374	187	2	Use two loops: i from 0 to n - 1 and j from i + 1 to n - 1. Add 1 to a counter whenever arr[i] + arr[j] == k.
+375	188	1	First work out the average, then go through the array a second time to compare.
+376	188	2	Compute the average as sum(arr) / n. Count elements that are strictly greater than it; elements equal to the average do not count.
+377	189	1	Print one line for each different value, showing how often it appears.
+378	189	2	Loop through the array in order, keep track of values already handled, and for each new value print value: count using arr.count(x).
+379	190	1	A value qualifies only if it appears one time and no more.
+380	190	2	Go through the array in order and keep each x where arr.count(x) == 1. Print the kept values on one line with spaces.
+381	191	1	Every character counts towards the length, including spaces and punctuation.
+382	191	2	Use len() on the input string. To practise loops, you can also count the characters one by one with a for loop.
+383	192	1	Strings can be indexed like lists. Think about which index gives the last character.
+384	192	2	Use s[0] for the first character and s[-1] for the last, and print them on two labelled lines. A one-character string gives the same character twice.
+385	193	1	Python strings have a method that changes every letter to its capital form.
+386	193	2	Use s.upper(). Digits, spaces and symbols are left unchanged automatically.
+387	194	1	This is the opposite of converting to uppercase.
+388	194	2	Use s.lower(). Only letters change; everything else stays the same.
+389	195	1	Count every character except spaces.
+390	195	2	Loop through the string and add 1 for each character that is not a space. Alternatively, subtract s.count with a space from len(s).
+391	196	1	Words are separated by spaces, but there might be more than one space between them.
+392	196	2	Use s.split() with no argument. It splits on any amount of whitespace, so the length of the resulting list is the word count.
+393	197	1	Read the two strings from two separate input lines.
+394	197	2	Join them with the + operator and print the result. Do not add a space between them unless the strings already contain one.
+395	198	1	Python compares strings in dictionary (ASCII) order when you use < and >.
+396	198	2	If s1 < s2 print First, if s1 > s2 print Second, otherwise print Equal. A shorter string that is a prefix of the other, such as app and apple, comes first.
+397	199	1	Every character has a number code. Python has a built-in function that gives you that code.
+398	199	2	Loop through the string and print each character with ord(ch) in the format ch: value. Spaces have a code too (32).
+399	200	1	An empty string has no characters at all, so its length is 0.
+400	200	2	Check len(s) == 0, or use if not s. Print Empty or Not Empty accordingly.
+401	201	1	Only letters are vowels or consonants. Digits, spaces and symbols should be ignored.
+402	201	2	For each character, skip it unless ch.isalpha(). If ch.lower() is in the vowel string, count a vowel; otherwise count a consonant.
+403	202	1	Each character belongs to one of three groups, but spaces are not counted at all.
+404	202	2	Skip spaces. Use ch.isdigit() for digits and ch.isalpha() for letters; anything else is special. Print the three labelled counts.
+405	203	1	Python can tell you whether a single letter is uppercase or lowercase.
+406	203	2	Loop through the characters and use ch.isupper() and ch.islower() to update two counters. Non-letters match neither.
+407	204	1	Without a dictionary, keep a simple list of characters you have already reported.
+408	204	2	Go through the string in order, skipping spaces. For each character not yet in your seen list, print ch: s.count(ch) and add it to the list.
+409	205	1	Go through the sentence and count the space characters. Every space counts, even when several are next to each other.
+410	205	2	Use a loop that adds 1 whenever ch == a single space, or use the string count method with a space as the argument.
+411	206	1	Read the string from line 1 and the character from line 2. Upper and lowercase are treated as different.
+412	206	2	Loop through the string and add 1 each time a character equals the given one exactly. If it never appears, print 0.
+413	207	1	Only letters matter, and the letter m itself goes in neither group.
+414	207	2	Convert each letter to lowercase. If it is less than m it is before; if it is greater than m it is after. Skip non-letters and m itself.
+415	208	1	Every single character is a substring that starts and ends with the same character, so those all count.
+416	208	2	Use two loops with i from 0 to n - 1 and j from i to n - 1, and count the pairs where s[i] == s[j]. Each such pair matches one substring.
+417	209	1	Split the sentence into words, then look at the first letter of each word.
+418	209	2	For each word from split(), check whether word[0].lower() is in the vowel string. Count the words that pass.
+419	210	1	Split the sentence into words and check the last letter of each one.
+420	210	2	For each word, check whether word[-1].lower() is s. Using lower() means words ending in a capital S also count.
+421	211	1	Without built-in reverse tools, build a new string by reading the characters from the end.
+422	211	2	Start with an empty string and put each character in front of it (rev = ch + rev), or loop i from len(s) - 1 down to 0 and add s[i].
+423	212	1	Each word is reversed on its own, but the words stay in the same order.
+424	212	2	Split the sentence into words, reverse each word (for example with slicing [::-1]), then join them back together with single spaces.
+425	213	1	The letters inside each word do not change. Only the position of the words changes.
+426	213	2	Split the sentence into a list of words, read the list from the last word to the first, and join the words with single spaces.
+427	214	1	A palindrome reads the same from both ends. Compare characters from the outside moving inwards.
+428	214	2	Compare s[i] with s[len(s) - 1 - i] for i up to the middle, or compare the string with its reverse. Upper and lowercase letters count as different here.
+429	215	1	Read the two strings from separate lines. If their lengths differ, they cannot be reverses of each other.
+430	215	2	Reverse the first string and check whether it is exactly equal to the second. Print Yes or No.
+431	216	1	The answer depends on whether the length is odd (one middle character) or even (two middle characters).
+432	216	2	Let mid = len(s) // 2. For an odd length print s[mid]; for an even length print s[mid - 1] and s[mid] together.
+433	217	1	Work out where the second half starts. For an odd length, the middle character is not part of the second half.
+434	217	2	The second half is the last len(s) // 2 characters, which is s[len(s) - len(s) // 2:]. Reverse that part and print it.
+435	218	1	You want everything between the first and the last character.
+436	218	2	Use slicing with s[1:-1]. It starts after the first character and stops before the last one.
+437	219	1	The digits must not move. Only the non-digit characters are reversed among themselves.
+438	219	2	Collect the non-digit characters into a list and reverse it. Then go through the original string: copy each digit as it is, and take the next character from the reversed list for every other position.
+439	220	1	Spaces stay exactly where they are. Only the other characters are reversed.
+440	220	2	Collect all the non-space characters and reverse them. Then rebuild the string: keep a space wherever the original had one, and fill the other positions from the reversed list in order.
+441	221	1	Build a new string that keeps only the characters that are not vowels.
+442	221	2	Loop through the string and add ch to the result only if ch.lower() is not in the vowel string. This removes uppercase vowels too.
+443	222	1	Keep every character except spaces.
+444	222	2	Loop through the string and add each character that is not a space to a new string. The replace method with an empty replacement also works.
+445	223	1	Every vowel becomes a star, and every other character stays the same.
+446	223	2	Loop through the string: if ch.lower() is a vowel, add a star to the result; otherwise add ch itself.
+447	224	1	Each space is swapped for an underscore, one for one. Double spaces become double underscores.
+448	224	2	Loop through the characters and add an underscore whenever you see a space, otherwise the character itself. The replace method also does this in one step.
+449	225	1	Keep every character that is not a digit, including letters, spaces and symbols.
+450	225	2	Loop through the string and add ch to the result only when ch.isdigit() is False.
+451	226	1	In this question, any character that appears more than once is removed completely, not just its extra copies.
+452	226	2	Go through the string and keep only the characters where s.count(ch) == 1. Upper and lowercase letters count as different characters.
+453	227	1	Keep a character the first time you see it, and skip it every time after that.
+454	227	2	Build the result one character at a time, adding ch only if it is not already in the result string.
+455	228	1	Only repeats that are next to each other are removed. The same letter can appear again later.
+456	228	2	Add a character to the result only when it is different from the last character added. Start with the first character of the string.
+457	229	1	Uppercase letters become lowercase and lowercase letters become uppercase. Everything else stays the same.
+458	229	2	Loop through the characters: use ch.lower() if ch.isupper(), ch.upper() if ch.islower(), and keep ch otherwise. Python also has a built-in swapcase method.
+459	230	1	Each letter moves to the next letter in the alphabet. Think about what should happen after z.
+460	230	2	Use ord() and chr() to move to the next letter, and wrap z back to a and Z back to A. Leave digits, spaces and symbols unchanged.
+461	231	1	First break the sentence into separate words, then print them one at a time.
+462	231	2	Use split() to get a list of words, then loop through the list and print each word. Each print starts a new line automatically.
+463	232	1	Check the length of each word and count the ones whose length is even.
+464	232	2	For each word from split(), add 1 to a counter when len(word) % 2 == 0.
+465	233	1	Go through the words and remember the longest one seen so far.
+466	233	2	Start with the first word. Replace it only when a word is strictly longer (use >, not >=), so the first of several equally long words is kept.
+467	234	1	Go through the words and remember the shortest one seen so far.
+468	234	2	Start with the first word and replace it only when a word is strictly shorter. That keeps the first word when there is a tie.
+469	235	1	Turn the sentence into a list of words so you can swap two positions.
+470	235	2	After split(), swap words[0] and words[-1], then join the list back together with single spaces. A one-word sentence stays the same.
+471	236	1	Compare the first and last letters of each word, ignoring upper and lowercase.
+472	236	2	For each word, check whether word[0].lower() == word[-1].lower(). Collect the matching words and print them on one line. A single-letter word always matches.
+473	237	1	A word counts if the letter a appears anywhere in it, in either upper or lowercase.
+474	237	2	For each word, check whether the letter a is in word.lower(). Count each word once, even if it contains several a letters.
+475	238	1	Only the first letter of each word changes. The rest of the word is left exactly as it was.
+476	238	2	For each word, build word[0].upper() + word[1:]. Then join the words with single spaces. Do not use title(), because it lowercases the other letters.
+477	239	1	Each word starts with a capital letter, and all the other letters become lowercase.
+478	239	2	For each word, combine word[0].upper() with word[1:].lower() (or use the capitalize method), then join the words with single spaces.
+479	240	1	The words should stay the same, but there should be exactly one space between each pair.
+480	240	2	split() with no argument ignores extra spaces. Join the resulting list back together with a single space.
+481	241	1	A number divisible by both 3 and 5 is a multiple of 15.
+482	241	2	Either test every number from 1 to N with % 15 == 0, or step straight through the multiples with range(15, N + 1, 15). Print one number per line.
+483	242	1	You can work with the digits arithmetically, or treat the number as text.
+484	242	2	Convert the number to a string, loop through its characters, and add int(ch) to a total. The % 10 and // 10 loop works just as well.
+485	243	1	The power used for each digit depends on how many digits the number has, so a 4-digit number uses the power 4.
+486	243	2	Turn the number into a string to find its length, add int(ch) ** length for every character, and compare the total with the original number.
+487	244	1	Reuse the Armstrong check on every number from 1 to 1000.
+488	244	2	Put the Armstrong test inside a function that returns True or False, then loop from 1 to 1000 and print each number the function accepts.
+489	245	1	Decide on the stopping point first. The smallest factorials, 0! and 1!, are both 1.
+490	245	2	If n is 0 or 1, return 1. Otherwise return n multiplied by the result of calling the function with n - 1.
+491	246	1	Look at each digit and check whether it is even. Remember that 0 is an even digit.
+492	246	2	Convert the number to a string and count the characters whose int value % 2 == 0. This also handles the input 0 without a special case.
+493	247	1	Check each number from 2 to N with a prime test and print the ones that pass.
+494	247	2	Write an is_prime helper that tests divisors from 2 while i * i <= the number. Call it inside a loop over range(2, N + 1).
+495	248	1	One quick way to reverse a number is to treat it as text.
+496	248	2	Convert to a string, reverse it with slicing [::-1], then convert back with int(). Converting back removes leading zeros, so 1200 becomes 21.
+497	249	1	Compare the number with its reverse, and print the answer in lowercase: true or false.
+498	249	2	Compare str(n) with str(n)[::-1]. Print the lowercase word true or false, not the Python values True and False.
+499	250	1	Add up the proper factors (every factor except the number itself) and compare the total with the number.
+500	250	2	Loop i from 1 to n // 2, because no proper factor can be larger than half the number. Add i when n % i == 0, then compare.
+501	251	1	Two strings are anagrams if they use exactly the same letters the same number of times. Ignore spaces and upper or lowercase.
+502	251	2	Remove the spaces and lowercase both strings, then sort each one with sorted(). If the sorted lists are equal, print Anagrams.
+503	252	1	Handle one word at a time. Each word gets its own vowel count on its own line.
+504	252	2	Split the sentence. For each word, count the characters whose lowercase form is a vowel, then print word: count. A word with no vowels prints 0.
+505	253	1	Only some words get reversed. Check each word length before deciding.
+506	253	2	For each word, if len(word) % 2 == 0 use word[::-1], otherwise keep the word. Join the results with single spaces.
+507	254	1	Each vowel has a fixed number: a=1, e=2, i=3, o=4, u=5. Uppercase vowels use the same numbers.
+508	254	2	Store the vowels in order in a string such as aeiou. For each character, if its lowercase form is in that string, add str(index + 1) to the result; otherwise add the character itself.
+509	255	1	Print each character that appears more than once, but only print it one time. Ignore spaces.
+510	255	2	Go through the string in order, skipping spaces. If s.count(ch) > 1 and ch is not already in your result list, add it. Print the list with spaces between the characters.
+511	256	1	For each word, compare its first and last letters without caring about upper or lowercase.
+512	256	2	Add 1 to a counter when word[0].lower() == word[-1].lower(). One-letter words always count.
+513	257	1	Only every second word changes: the 2nd, 4th, 6th and so on. The first word stays as it is.
+514	257	2	Loop over the words with their index. When the index is odd (1, 3, 5, ...), swap the case of that word, for example with swapcase(). Join the words with spaces.
+515	258	1	If you write a string twice in a row, every possible rotation of it appears somewhere inside.
+516	258	2	First check that both strings have the same length. Then check whether the second string is found inside the first string joined to itself (s1 + s1).
+517	259	1	Count the vowels in every word and remember the word with the highest count so far.
+518	259	2	Start with the first word and its count. Only replace it when another word has strictly more vowels, so the first word wins any tie.
+519	260	1	Keep a word the first time it appears and skip any later copies. Hi and hi count as different words.
+520	260	2	Build a result list of words, adding a word only if it is not already in the list. Join the list with single spaces.
+521	261	1	You can find both values in a single pass through the array.
+522	261	2	Set both max and min to arr[0], then update each one as you loop through the rest. Print them on two labelled lines.
+523	262	1	This time, try counting each group directly with a short expression instead of one big if / elif chain.
+524	262	2	For example, count positives with sum(1 for x in arr if x > 0), and do the same for negatives and zeros. Print the three labelled lines.
+525	263	1	Unique here means each different value is printed once, in the order it first appears.
+526	263	2	Go through the array and add each value to a result list only if it is not already there. Print the result on one line.
+527	264	1	In-place means changing the original list, without creating a second one.
+528	264	2	Use two pointers: left starts at 0 and right at n - 1. Swap arr[left] and arr[right], move both pointers towards the centre, and stop when they meet.
+529	265	1	The non-zero numbers keep their original order, and all the zeros go to the end.
+530	265	2	Collect the non-zero elements into a new list, then add as many zeros as were removed. Print the combined list.
+531	266	1	Two conditions must both be true: the position is even (0, 2, 4, ...) and the value at that position is even.
+532	266	2	Loop with range(0, n, 2) so you only visit even indexes, and count the elements where arr[i] % 2 == 0.
+533	267	1	Read the two arrays using the 4-line input format, then combine them with A first and B second.
+534	267	2	Python lets you join two lists with +. Print the merged list on one line with spaces.
+535	268	1	Try finding the answer in one pass by tracking both the largest and the second largest values at the same time.
+536	268	2	Keep first and second. For each x, if x > first, move first into second and set first = x; else if x is less than first and greater than second, set second = x. Equal values are ignored.
+537	269	1	Python slicing can rebuild the rotated list in a single step.
+538	269	2	The rotated list is the last element followed by everything before it, which is arr[-1:] + arr[:-1].
+539	270	1	Only positions 1, 3, 5 and so on are added. Indexes start at 0.
+540	270	2	Loop with range(1, n, 2) and add arr[i] to the total. With only one element, there are no odd indexes, so the sum is 0.
+541	271	1	You need rows and columns, so think of a loop inside a loop.
+542	271	2	Use an outer loop for i from 1 to 10 and an inner loop for j from 1 to 10. Collect i * j for each row and print the row with single spaces between the numbers.
+543	272	1	Check every pair of positions once, where the first position comes before the second.
+544	272	2	Use i from 0 to n - 1 and j from i + 1 to n - 1. When arr[i] + arr[j] == k, print arr[i] and arr[j] on one line, separated by a space.
+545	273	1	A subarray is a continuous slice of the array. Each one is defined by where it starts and where it ends.
+546	273	2	Use an outer loop for the start index and an inner loop for the end index, from start to n - 1. Print arr[start:end + 1] with spaces between the elements.
+547	274	1	Check both directions separately, using two flags that start as True.
+548	274	2	Compare each pair of neighbours. If any arr[i] > arr[i + 1], the array is not ascending; if any arr[i] < arr[i + 1], it is not descending. Print whichever flag is still True, or Not Sorted.
+549	275	1	Track the current run of x values as you go, and remember the longest run you have seen.
+550	275	2	When an element equals x, add 1 to the current run and update the best if needed. When it does not, reset the current run to 0. If x never appears, the best stays 0.
+551	276	1	Compare every pair of positions in the string, as the description says, using nested loops.
+552	276	2	Loop i from 0 to n - 1 and j from i + 1 to n - 1. Add 1 to a counter whenever s[i] == s[j]. Print the total count.
+553	277	1	Row 1 shows A, row 2 shows AB, and so on. Each row adds the next letter of the alphabet.
+554	277	2	For row i, build a string from chr(65) up to chr(64 + i), or slice the uppercase alphabet up to i characters, and print it.
+555	278	1	Each row starts and ends with 1. Every number in between is the sum of the two numbers above it.
+556	278	2	Keep the previous row as a list. Build the next row as 1, then prev[j - 1] + prev[j] for each inner position, then 1. Print each row with single spaces.
+557	279	1	This time N is the largest allowed value, not the number of terms. Stop once the next Fibonacci number would be bigger than N.
+558	279	2	Write a recursive function that takes the current two terms a and b. If a > N, stop; otherwise print a and call the function with b and a + b. Start with 0 and 1.
+559	280	1	Fill an n x n grid with numbers, moving right, then down, then left, then up, and turning inwards each time you complete a side.
+560	280	2	Keep four boundaries: top, bottom, left and right. Fill the top row and move top down, fill the right column and move right in, and so on, until the counter passes n * n. Then print each row with spaces.
+561	281	1	A student passes with a mark of 40 or more, so 40 itself counts as a pass.
+562	281	2	Loop through the marks and add 1 to a counter when a mark is >= 40. Print the count.
+563	282	1	Every age goes into exactly one group: under 18 is a minor, 18 to 59 is an adult, and 60 or more is a senior.
+564	282	2	Use three counters and an if / elif / else for each age. Print the counts in the order Adults, Minors, Seniors.
+565	283	1	Four separate rules must all be true. Track each one with its own flag.
+566	283	2	Loop through the characters and set flags using isupper(), islower() and isdigit(). Anything that is none of these counts as special. The password is Valid only if all four flags are True.
+567	284	1	Read the line and split it into three parts: the first number, the operator and the second number.
+568	284	2	Python 3.10 and later has match / case, which works like switch-case. Match the operator and use + - * or // (integer division) on the two numbers.
+569	285	1	Read n, then the line of H and T results. You only need two counters.
+570	285	2	Split the second line, then count the H values and the T values, either with a loop or with the list count method. Print the Heads and Tails lines.
+571	286	1	Only digits that actually appear should be printed, from the smallest digit to the largest.
+572	286	2	Treat the number as a string. Loop d from 0 to 9, count how many times str(d) appears, and print d: count only when the count is more than 0.
+573	287	1	For each element of A, check whether it also appears in B, and print each common value only once.
+574	287	2	Turn B into a set for fast lookups. Go through A in order and keep x if it is in that set and not already in your result list.
+575	288	1	Go through the first string and keep each character that also appears in the second string. Skip spaces.
+576	288	2	Add a character to the result only if it is in the second string and not already in the result. Print the characters separated by spaces, in the order of the first string.
+577	289	1	Write a reusable prime-check function so the counting loop stays simple.
+578	289	2	Count with sum(1 for x in arr if is_prime(x)). Make sure is_prime returns False for 0, 1 and negative numbers.
+579	290	1	Check each word on its own to see whether it reads the same backwards, ignoring upper and lowercase.
+580	290	2	For each word, compare word.lower() with word.lower()[::-1]. Keep the matching words in their original form and print them separated by spaces.
 \.
 
 
 --
--- TOC entry 5135 (class 0 OID 16444)
--- Dependencies: 230
 -- Data for Name: levels; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
@@ -924,8 +1459,6 @@ COPY public.levels (level_id, phase_id, level_number, level_name, description) F
 
 
 --
--- TOC entry 5133 (class 0 OID 16424)
--- Dependencies: 228
 -- Data for Name: phases; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
@@ -940,8 +1473,6 @@ COPY public.phases (phase_id, subject_id, phase_number, phase_name, description)
 
 
 --
--- TOC entry 5131 (class 0 OID 16411)
--- Dependencies: 226
 -- Data for Name: subjects; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
@@ -951,8 +1482,6 @@ COPY public.subjects (subject_id, subject_name, description) FROM stdin;
 
 
 --
--- TOC entry 5141 (class 0 OID 16509)
--- Dependencies: 236
 -- Data for Name: test_cases; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
@@ -1834,8 +2363,6 @@ COPY public.test_cases (test_case_id, challenge_id, test_case_number, input_data
 
 
 --
--- TOC entry 5156 (class 0 OID 0)
--- Dependencies: 233
 -- Name: challenge_examples_example_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
@@ -1843,8 +2370,6 @@ SELECT pg_catalog.setval('public.challenge_examples_example_id_seq', 197, true);
 
 
 --
--- TOC entry 5157 (class 0 OID 0)
--- Dependencies: 231
 -- Name: challenges_challenge_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
@@ -1852,17 +2377,13 @@ SELECT pg_catalog.setval('public.challenges_challenge_id_seq', 290, true);
 
 
 --
--- TOC entry 5158 (class 0 OID 0)
--- Dependencies: 237
 -- Name: hints_hint_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public.hints_hint_id_seq', 1, false);
+SELECT pg_catalog.setval('public.hints_hint_id_seq', 580, true);
 
 
 --
--- TOC entry 5159 (class 0 OID 0)
--- Dependencies: 229
 -- Name: levels_level_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
@@ -1870,8 +2391,6 @@ SELECT pg_catalog.setval('public.levels_level_id_seq', 29, true);
 
 
 --
--- TOC entry 5160 (class 0 OID 0)
--- Dependencies: 227
 -- Name: phases_phase_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
@@ -1879,8 +2398,6 @@ SELECT pg_catalog.setval('public.phases_phase_id_seq', 6, true);
 
 
 --
--- TOC entry 5161 (class 0 OID 0)
--- Dependencies: 225
 -- Name: subjects_subject_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
@@ -1888,8 +2405,6 @@ SELECT pg_catalog.setval('public.subjects_subject_id_seq', 1, true);
 
 
 --
--- TOC entry 5162 (class 0 OID 0)
--- Dependencies: 235
 -- Name: test_cases_test_case_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
@@ -1897,7 +2412,6 @@ SELECT pg_catalog.setval('public.test_cases_test_case_id_seq', 876, true);
 
 
 --
--- TOC entry 4960 (class 2606 OID 16500)
 -- Name: challenge_examples challenge_examples_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1906,7 +2420,6 @@ ALTER TABLE ONLY public.challenge_examples
 
 
 --
--- TOC entry 4956 (class 2606 OID 16480)
 -- Name: challenges challenges_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1915,7 +2428,6 @@ ALTER TABLE ONLY public.challenges
 
 
 --
--- TOC entry 4968 (class 2606 OID 16541)
 -- Name: hints hints_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1924,7 +2436,6 @@ ALTER TABLE ONLY public.hints
 
 
 --
--- TOC entry 4952 (class 2606 OID 16455)
 -- Name: levels levels_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1933,7 +2444,6 @@ ALTER TABLE ONLY public.levels
 
 
 --
--- TOC entry 4948 (class 2606 OID 16435)
 -- Name: phases phases_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1942,7 +2452,6 @@ ALTER TABLE ONLY public.phases
 
 
 --
--- TOC entry 4944 (class 2606 OID 16420)
 -- Name: subjects subjects_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1951,7 +2460,6 @@ ALTER TABLE ONLY public.subjects
 
 
 --
--- TOC entry 4946 (class 2606 OID 16422)
 -- Name: subjects subjects_subject_name_key; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1960,7 +2468,6 @@ ALTER TABLE ONLY public.subjects
 
 
 --
--- TOC entry 4964 (class 2606 OID 16521)
 -- Name: test_cases test_cases_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1969,7 +2476,6 @@ ALTER TABLE ONLY public.test_cases
 
 
 --
--- TOC entry 4962 (class 2606 OID 16502)
 -- Name: challenge_examples unique_example_per_challenge; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1978,7 +2484,6 @@ ALTER TABLE ONLY public.challenge_examples
 
 
 --
--- TOC entry 4970 (class 2606 OID 16543)
 -- Name: hints unique_hint_per_challenge; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1987,7 +2492,6 @@ ALTER TABLE ONLY public.hints
 
 
 --
--- TOC entry 4954 (class 2606 OID 16457)
 -- Name: levels unique_level_per_phase; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -1996,7 +2500,6 @@ ALTER TABLE ONLY public.levels
 
 
 --
--- TOC entry 4950 (class 2606 OID 16437)
 -- Name: phases unique_phase_per_subject; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2005,7 +2508,6 @@ ALTER TABLE ONLY public.phases
 
 
 --
--- TOC entry 4958 (class 2606 OID 16482)
 -- Name: challenges unique_question_per_level; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2014,7 +2516,6 @@ ALTER TABLE ONLY public.challenges
 
 
 --
--- TOC entry 4966 (class 2606 OID 16523)
 -- Name: test_cases unique_test_case_per_challenge; Type: CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2023,7 +2524,6 @@ ALTER TABLE ONLY public.test_cases
 
 
 --
--- TOC entry 4973 (class 2606 OID 16483)
 -- Name: challenges fk_challenges_level; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2032,7 +2532,6 @@ ALTER TABLE ONLY public.challenges
 
 
 --
--- TOC entry 4974 (class 2606 OID 16503)
 -- Name: challenge_examples fk_examples_challenge; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2041,7 +2540,6 @@ ALTER TABLE ONLY public.challenge_examples
 
 
 --
--- TOC entry 4976 (class 2606 OID 16544)
 -- Name: hints fk_hints_challenge; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2050,7 +2548,6 @@ ALTER TABLE ONLY public.hints
 
 
 --
--- TOC entry 4972 (class 2606 OID 16458)
 -- Name: levels fk_levels_phase; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2059,7 +2556,6 @@ ALTER TABLE ONLY public.levels
 
 
 --
--- TOC entry 4971 (class 2606 OID 16438)
 -- Name: phases fk_phases_subject; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2068,7 +2564,6 @@ ALTER TABLE ONLY public.phases
 
 
 --
--- TOC entry 4975 (class 2606 OID 16524)
 -- Name: test_cases fk_test_cases_challenge; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2076,11 +2571,9 @@ ALTER TABLE ONLY public.test_cases
     ADD CONSTRAINT fk_test_cases_challenge FOREIGN KEY (challenge_id) REFERENCES public.challenges(challenge_id) ON DELETE CASCADE;
 
 
--- Completed on 2026-12-04 13:24:22
-
 --
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 9gnszgwMlUUvu1gVXv3Cy6L7riJEliph9BDzmeCU4ZErY3T1a9fOJHc4zWlW5zp
+\unrestrict v5QhhMVX8Xt5lgpM8kxwp1LgRuzWlk7Xo77sDlkry0UZ4oioVufplBdrtjm7Jgy
 
