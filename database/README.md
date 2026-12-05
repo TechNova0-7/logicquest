@@ -43,3 +43,13 @@ psql -U postgres -d logicquest_db -f logicquest_backup.sql
 - Challenge difficulty is currently left NULL because it was not specified in the source PDF.
 - Challenge status is set to `draft`.
 - Sample examples and test cases are proposed based on the problem statements and should be reviewed by the team.
+
+## Hosted Database – Supabase
+
+The LogicQuest PostgreSQL database is hosted on Supabase.
+
+For hosted database connection details, migration instructions, backup and restore steps, security information, and verification results, refer to:
+
+[Supabase Migration Guide](SUPABASE_MIGRATION.md)
+
+The backend team should connect using the Supabase Session Pooler. Store the database connection string in a local `.env` file and never commit credentials to GitHub.
