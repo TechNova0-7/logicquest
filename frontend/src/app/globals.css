@@ -1,26 +1,36 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Fonts: these variables are created by next/font in layout.tsx */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-space-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Design tokens: each one becomes a Tailwind class automatically */
+@theme {
+  /* colours → bg-sun, text-ink, border-ink, bg-brand ... */
+  --color-ink: #111111;        /* text, borders, shadows */
+  --color-paper: #ffffff;      /* cards */
+  --color-cream: #fff3c4;      /* locked nodes, progress track */
+  --color-sun: #ffd84d;        /* page background */
+  --color-brand: #3d5afe;      /* blue buttons, XP card */
+  --color-brand-soft: #dfe4ff; /* hint panel */
+  --color-hot: #ff6b9a;        /* pink: Submit, current level */
+  --color-success: #1f9d55;    /* passed tests */
+  --color-danger: #e5484d;     /* failed tests */
+  --color-editor: #121212;     /* code editor background */
+
+  /* shadows → shadow-hard, shadow-hard-sm */
+  --shadow-hard: 4px 4px 0 0 #111111;
+  --shadow-hard-sm: 2px 2px 0 0 #111111;
+
+  /* corner radius → rounded-card */
+  --radius-card: 14px;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom class for the dotted yellow background → bg-dots */
+@utility bg-dots {
+  background-color: var(--color-sun);
+  background-image: radial-gradient(rgb(0 0 0 / 0.12) 1px, transparent 1px);
+  background-size: 18px 18px;
 }
