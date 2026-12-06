@@ -1,0 +1,35 @@
+import type { ButtonHTMLAttributes } from "react";
+import { cn } from "@/lib/cn";
+
+type Variant = "primary" | "pink" | "white";
+
+const variantClasses: Record<Variant, string> = {
+  primary: "bg-brand text-paper",
+  pink: "bg-hot text-ink",
+  white: "bg-paper text-ink",
+};
+
+interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+  variant?: Variant;
+}
+
+export function Button({
+  variant = "primary",
+  type = "button",
+  className,
+  ...props
+}: ButtonProps) {
+  return (
+    <button
+      type={type}
+      className={cn(
+        "inline-flex items-center justify-center gap-2 rounded-xl border-2 border-ink px-5 py-3 font-bold shadow-hard transition",
+        "active:translate-x-1 active:translate-y-1 active:shadow-none",
+        "disabled:pointer-events-none disabled:opacity-50",
+        variantClasses[variant],
+        className
+      )}
+      {...props}
+    />
+  );
+}
