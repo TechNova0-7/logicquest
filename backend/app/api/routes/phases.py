@@ -1,6 +1,10 @@
-from fastapi import APIRouter
+
+from fastapi import APIRouter, HTTPException
 
 router = APIRouter()
+
+# Temporary phase data
+# This will be fetched from Supabase PostgreSQL after database integration.
 
 phases = [
     {
@@ -36,15 +40,20 @@ phases = [
 ]
 
 
+# Get all available phases
 @router.get("/phases")
 def get_phases():
     return phases
 
 
+# Get one phase using its ID
 @router.get("/phases/{phase_id}")
 def get_phase(phase_id: int):
     for phase in phases:
         if phase["id"] == phase_id:
             return phase
 
-    return {"message": "Phase not found"}
+    raise HTTPException(
+        status_code=404,
+        detail="Phase not found"
+    )
