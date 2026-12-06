@@ -1,0 +1,44 @@
+import type { Challenge, SubmissionResult } from "@/types/challenge";
+
+export const mockChallenges: Challenge[] = [
+  {
+    id: "palindrome",
+    title: "Palindrome Number",
+    topic: "loops",
+    xpReward: 15,
+    description:
+      "Read a number n. If it reads the same backwards, print Palindrome. Otherwise print Not Palindrome.",
+    examples: [
+      { input: "121", output: "Palindrome" },
+      { input: "123", output: "Not Palindrome" },
+    ],
+    rules: ["No str() or [::-1]. Use % and //."],
+    starterCode: `n = int(input())
+
+# write your code here
+`,
+    hints: [
+      { order: 1, text: "When the loop ends, what is n? Look at the line where you compare rev." },
+      { order: 2, text: "The loop changes n until it becomes 0. Save a copy of n before the loop starts." },
+      { order: 3, text: "Write original = n before the loop, then compare rev == original." },
+    ],
+    hintCostPercent: 10,
+  },
+];
+
+// A fake result: what the backend might return after Submit
+export const mockSubmissionResult: SubmissionResult = {
+  challengeId: "palindrome",
+  results: [
+    { id: "t1", passed: false, hidden: false, input: "121", expectedOutput: "Palindrome", actualOutput: "Not Palindrome" },
+    { id: "t2", passed: true,  hidden: false, input: "123", expectedOutput: "Not Palindrome", actualOutput: "Not Palindrome" },
+    { id: "t3", passed: true,  hidden: true },
+    { id: "t4", passed: false, hidden: true },
+    { id: "t5", passed: false, hidden: true },
+  ],
+};
+
+// Find one challenge by its id (undefined if it doesn't exist)
+export function getMockChallenge(id: string): Challenge | undefined {
+  return mockChallenges.find((c) => c.id === id);
+}
