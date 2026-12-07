@@ -8,10 +8,10 @@ interface TopBarProps {
 
 export function TopBar({ user }: TopBarProps) {
   return (
-    <header className="sticky top-0 z-10 border-b-2 border-ink bg-paper">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
+    <header className="sticky top-0 z-20 h-16 border-b-2 border-ink bg-paper">
+      <div className="flex h-full items-center justify-between gap-2 px-3 md:px-8">
         {/* Logo: clicking it goes to the dashboard */}
-        <Link href="/" className="flex items-center gap-2 font-bold tracking-tight">
+        <Link href="/" className="flex shrink-0 items-center gap-2 text-sm font-bold tracking-tight md:text-base">
           <span className="flex h-8 w-8 items-center justify-center rounded-lg border-2 border-ink bg-brand text-paper">
             <svg
               viewBox="0 0 24 24"
@@ -33,11 +33,11 @@ export function TopBar({ user }: TopBarProps) {
         </Link>
 
         {/* XP and streak */}
-        <div className="flex gap-2">
-          <Badge tone="sun" className="text-sm">
+        <div className="flex shrink-0 gap-1.5 md:gap-2">
+          <Badge tone="sun" className="md:text-sm">
             ★ {user.xp.toLocaleString()}
           </Badge>
-          <Badge className="text-sm">{user.streakDays} days</Badge>
+          <Badge className="md:text-sm">{user.streakDays} days</Badge>
         </div>
       </div>
     </header>

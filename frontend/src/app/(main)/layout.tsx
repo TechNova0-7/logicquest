@@ -8,7 +8,7 @@ export default function MainLayout({
   return (
     <>
       <TopBar user={mockUser} />
-      <div className="mx-auto max-w-5xl pb-24">{children}</div>
+      <div className="pb-24 md:pb-0 md:pl-56">{children}</div>
       <BottomNav />
     </>
   );

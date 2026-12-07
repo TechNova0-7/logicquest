@@ -25,7 +25,10 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="bg-dots min-h-screen font-sans text-ink antialiased">
+      <body
+        suppressHydrationWarning
+        className="bg-dots min-h-screen overflow-x-clip font-sans text-ink antialiased"
+      >
         {children}
       </body>
     </html>

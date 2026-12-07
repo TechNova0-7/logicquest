@@ -9,6 +9,17 @@ const variantClasses: Record<Variant, string> = {
   white: "bg-paper text-ink",
 };
 
+// Button styles as a function, so a <Link> can look like a button too
+export function buttonClasses(variant: Variant = "primary", className?: string) {
+  return cn(
+    "inline-flex items-center justify-center gap-2 rounded-xl border-2 border-ink px-5 py-3 font-bold shadow-hard transition",
+    "active:translate-x-1 active:translate-y-1 active:shadow-none",
+    "disabled:pointer-events-none disabled:opacity-50",
+    variantClasses[variant],
+    className
+  );
+}
+
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: Variant;
 }
@@ -19,17 +30,5 @@ export function Button({
   className,
   ...props
 }: ButtonProps) {
-  return (
-    <button
-      type={type}
-      className={cn(
-        "inline-flex items-center justify-center gap-2 rounded-xl border-2 border-ink px-5 py-3 font-bold shadow-hard transition",
-        "active:translate-x-1 active:translate-y-1 active:shadow-none",
-        "disabled:pointer-events-none disabled:opacity-50",
-        variantClasses[variant],
-        className
-      )}
-      {...props}
-    />
-  );
+  return <button type={type} className={buttonClasses(variant, className)} {...props} />;
 }
