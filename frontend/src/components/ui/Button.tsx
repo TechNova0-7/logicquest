@@ -12,7 +12,7 @@ const variantClasses: Record<Variant, string> = {
 // Button styles as a function, so a <Link> can look like a button too
 export function buttonClasses(variant: Variant = "primary", className?: string) {
   return cn(
-    "inline-flex items-center justify-center gap-2 rounded-xl border-2 border-ink px-5 py-3 font-bold shadow-hard transition",
+    "inline-flex select-none items-center justify-center gap-2 rounded-xl border-2 border-ink px-5 py-3 font-bold shadow-hard transition",
     "active:translate-x-1 active:translate-y-1 active:shadow-none",
     "disabled:pointer-events-none disabled:opacity-50",
     variantClasses[variant],

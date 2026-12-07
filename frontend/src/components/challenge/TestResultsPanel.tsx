@@ -1,7 +1,8 @@
 import { Check, X } from "lucide-react";
 import { Card } from "@/components/ui/Card";
 import { Badge } from "@/components/ui/Badge";
-import { Button } from "@/components/ui/Button";
+import Link from "next/link";
+import { buttonClasses } from "@/components/ui/Button";
 import { cn } from "@/lib/cn";
 import type { SubmissionResult } from "@/types/challenge";
 
@@ -75,7 +76,12 @@ export function TestResultsPanel({ result }: TestResultsPanelProps) {
         </dl>
       )}
 
-      <Button className="mt-4 w-full">See my code run</Button>
+      <Link
+        href={`/challenge/${result.challengeId}/run`}
+        className={buttonClasses("primary", "mt-4 w-full")}
+      >
+        See my code run
+      </Link>
     </Card>
   );
 }
