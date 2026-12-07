@@ -1,4 +1,3 @@
-
 # Python
 __pycache__/
 *.py[cod]
@@ -14,3 +13,6 @@ venv/
 
 # Database backups
 *.backup
+
+# Pytest
+.pytest_cache/
