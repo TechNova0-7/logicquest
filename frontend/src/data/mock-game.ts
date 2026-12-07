@@ -34,3 +34,14 @@ export const mockWorlds: World[] = [
     ],
   },
 ];
+
+// Find where a challenge sits on the map
+export function findMapNode(challengeId: string) {
+  for (const world of mockWorlds) {
+    for (const level of world.levels) {
+      const node = level.nodes.find((n) => n.challengeId === challengeId);
+      if (node) return { world, level, node };
+    }
+  }
+  return undefined;
+}
