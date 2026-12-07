@@ -28,4 +28,5 @@ export const mockRewards: Rewards = {
   player_level: 7,
   streak: { current_days: 7, longest_days: 7, freezes: 1, extended: true, freeze_earned: true, freezes_used: 0, reset: false },
   new_achievements: [mockAchievements[7]],
+  unlocked_levels: [],
 };

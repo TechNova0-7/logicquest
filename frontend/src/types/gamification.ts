@@ -42,6 +42,43 @@ export interface Rewards {
   player_level: number;
   streak: StreakInfo | null;
   new_achievements: Achievement[];
+  unlocked_levels: UnlockedLevel[];   // levels this solve just opened ("Level 3 unlocked!")
+}
+
+// ----- Level unlocking / world map -----
+
+export type NodeStatus = "done" | "current" | "locked";
+
+export interface MapNode {
+  challenge_id: number;
+  order: number;          // question 1..10 inside the level
+  status: NodeStatus;
+  stars: number;          // 0-3
+}
+
+export interface MapLevel {
+  level_id: number;
+  phase_id: number;
+  phase_number: number;
+  phase_title: string;
+  number: number;                    // level number inside the phase
+  title: string;
+  unlocked: boolean;
+  solved: number;                    // "2 of 10 done"
+  total: number;
+  solve_to_unlock_next: number;      // "solve 7 to open Level 3"
+  remaining_to_unlock_next: number;
+  stars: number;
+  max_stars: number;
+  nodes: MapNode[];
+}
+
+export interface UnlockedLevel {
+  level_id: number;
+  phase_number: number;
+  number: number;
+  title: string;
+  phase_title: string;
 }
 
 export interface Profile {
@@ -55,6 +92,8 @@ export interface Profile {
   stars: number;
   max_stars: number;
   first_try_combo: number;
+  levels_unlocked: number;
+  levels_total: number;
   streak: StreakInfo;
   achievements_earned: number;
   achievements_total: number;

@@ -52,6 +52,16 @@ export function RewardSummary({ rewards }: { rewards: Rewards }) {
           </Card>
         )}
 
+        {rewards.unlocked_levels?.map((lv) => (
+          <Card key={lv.level_id} tone="soft">
+            <p className="text-xs font-bold uppercase">Unlocked</p>
+            <p className="text-lg font-bold leading-tight">
+              Phase {lv.phase_number} · Level {lv.number}
+            </p>
+            <p className="text-sm">{lv.title}</p>
+          </Card>
+        ))}
+
         {rewards.new_achievements.map((a) => (
           <Card key={a.code} tone="hot" className="flex items-center gap-3">
             <TrophyIcon tier={a.tier} />

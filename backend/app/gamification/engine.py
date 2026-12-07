@@ -19,6 +19,7 @@ from . import catalog as cat
 from .content import ContentProvider
 from .models import ChallengeProgress, Rewards, StreakState, StreakUpdate, UserStats
 from .store import GamificationStore
+from . import unlocking
 
 
 def _utcnow() -> datetime:
@@ -64,6 +65,7 @@ class GamificationEngine:
             now = self.clock()
             local = _aware(client_time) if client_time else now
             p = self.store.get_progress(user_id, challenge_id)
+            open_before = {lv["level_id"] for lv in self.world_map(user_id) if lv["unlocked"]}
 
             timer_started = p.first_opened_at is not None
             if not timer_started:
@@ -125,6 +127,12 @@ class GamificationEngine:
                 rewards.streak = self.streak_view(user_id, local.date())
 
             rewards.new_achievements = self._award(user_id, events, now)
+            if rewards.first_solve:
+                rewards.unlocked_levels = [
+                    {k: lv[k] for k in ("level_id", "phase_number", "number", "title", "phase_title")}
+                    for lv in self.world_map(user_id)
+                    if lv["unlocked"] and lv["level_id"] not in open_before
+                ]
             rewards.total_xp = self.store.total_xp(user_id)
             rewards.player_level = config.player_level(rewards.total_xp)
             return rewards
@@ -149,9 +157,22 @@ class GamificationEngine:
             "max_stars": 3 * len(all_ids),
             "streak": self.streak_view(user_id, today),
             "first_try_combo": self.store.get_stats(user_id).first_try_run,
+            "levels_unlocked": sum(1 for lv in self.world_map(user_id) if lv["unlocked"]),
+            "levels_total": len(unlocking.ordered_levels(self.content)),
             "achievements_earned": len(earned),
             "achievements_total": len(self.catalog),
         }
+
+    def world_map(self, user_id: str) -> list[dict]:
+        """Every level (in play order) with unlocked/locked and each question's status."""
+        progress = self.store.list_progress(user_id)
+        solved = {p.challenge_id for p in progress if p.solved}
+        stars = {p.challenge_id: p.stars for p in progress if p.solved}
+        return unlocking.build_map(self.content, solved, stars)
+
+    def is_challenge_open(self, user_id: str, challenge_id: int) -> bool:
+        """Can this player open this question? Use it to block locked questions."""
+        return unlocking.is_challenge_open(self.world_map(user_id), challenge_id)
 
     def achievements(self, user_id: str) -> list[dict]:
         earned = self.store.earned_achievements(user_id)

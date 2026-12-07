@@ -46,3 +46,10 @@ def test_submissions_hook_passes_rewards(monkeypatch):
     # without user_id nothing changes for anonymous runs
     r = client.post("/submissions", json={"challenge_id": 1002, "code": "print('ok')"}).json()
     assert "rewards" not in r
+
+
+def test_map_and_unlocked_endpoints():
+    m = client.get("/gamification/users/stu3/map").json()
+    assert m[0]["unlocked"] is True and m[0]["nodes"][0]["status"] == "current"
+    assert client.get("/gamification/users/stu3/challenges/1001/unlocked").json()["unlocked"] is True
+    assert client.get("/gamification/users/stu3/challenges/1002/unlocked").json()["unlocked"] is False

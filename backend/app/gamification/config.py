@@ -22,6 +22,16 @@ TWO_STAR_MAX_FAILS = 2        # 1 or 2 failed submits     -> 2 stars
                               # 3 or more failed submits  -> 1 star
 
 # ---------------------------------------------------------------------------
+# Level unlocking (mockup: "2 of 10 done · solve 7 to open Level 3")
+# ---------------------------------------------------------------------------
+LEVEL_UNLOCK_SOLVES = 7               # solve 7 questions in a level to open the next level
+PHASE_UNLOCK_NEEDS_FULL_CLEAR = False # False: the next phase opens like any next level
+                                      #        (7 solves in the last level of the phase)
+                                      # True:  every question in the previous phase must be solved
+QUESTIONS_UNLOCK_IN_ORDER = True      # inside an open level, question N opens after N-1 is solved
+                                      # (the map's done / current / locked circles)
+
+# ---------------------------------------------------------------------------
 # Daily streak
 # ---------------------------------------------------------------------------
 STREAK_FREEZE_EVERY_DAYS = 7  # earn 1 streak freeze at every 7-day milestone

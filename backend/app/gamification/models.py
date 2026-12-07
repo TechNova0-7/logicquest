@@ -69,6 +69,7 @@ class Rewards:
     player_level: int = 1
     streak: Optional[dict] = None
     new_achievements: list = field(default_factory=list)
+    unlocked_levels: list = field(default_factory=list)   # levels this solve just opened
 
     def to_dict(self) -> dict:
         return asdict(self)

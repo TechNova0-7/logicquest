@@ -46,6 +46,18 @@ def get_user_progress(user_id: str):
     return get_engine().progress(user_id)
 
 
+# World map: levels unlocked/locked, "solve 7 to open the next level", question circles
+@router.get("/users/{user_id}/map")
+def get_world_map(user_id: str):
+    return get_engine().world_map(user_id)
+
+
+# Is this question open for this player? (frontend/backend can block locked ones)
+@router.get("/users/{user_id}/challenges/{challenge_id}/unlocked")
+def is_unlocked(user_id: str, challenge_id: int):
+    return {"challenge_id": challenge_id, "unlocked": get_engine().is_challenge_open(user_id, challenge_id)}
+
+
 # Call when the student opens a question (starts its timer for the time gags)
 @router.post("/users/{user_id}/challenges/{challenge_id}/open")
 def open_challenge(user_id: str, challenge_id: int):

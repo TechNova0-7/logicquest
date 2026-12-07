@@ -1,4 +1,4 @@
-import type { Achievement, Profile, Rewards } from "@/types/gamification";
+import type { Achievement, MapLevel, Profile, Rewards } from "@/types/gamification";
 
 // Set NEXT_PUBLIC_API_URL in frontend/.env.local if the backend runs elsewhere.
 const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
@@ -23,6 +23,16 @@ export const getAchievements = (userId: string) =>
 export const getProgress = (userId: string) =>
   call<{ challenge_id: number; solved: boolean; stars: number }[]>(
     `/gamification/users/${userId}/progress`
+  );
+
+// World map: every level with unlocked/locked and each question's done/current/locked
+export const getWorldMap = (userId: string) =>
+  call<MapLevel[]>(`/gamification/users/${userId}/map`);
+
+// Ask the server if one question is open (e.g. before showing the editor)
+export const isChallengeUnlocked = (userId: string, challengeId: number) =>
+  call<{ challenge_id: number; unlocked: boolean }>(
+    `/gamification/users/${userId}/challenges/${challengeId}/unlocked`
   );
 
 // Call when a question page opens (starts the timer for the time-based gags)
