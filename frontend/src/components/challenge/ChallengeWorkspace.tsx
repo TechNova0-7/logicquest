@@ -4,7 +4,9 @@ import { useState } from "react";
 import { EditorPanel } from "./EditorPanel";
 import { TestResultsPanel } from "./TestResultsPanel";
 import { mockSubmissionResult } from "@/data/mock-challenges";
+import { HintPanel } from "./HintPanel";
 import type { Challenge, SubmissionResult } from "@/types/challenge";
+
 
 interface ChallengeWorkspaceProps {
   challenge: Challenge;
@@ -13,6 +15,11 @@ interface ChallengeWorkspaceProps {
 export function ChallengeWorkspace({ challenge }: ChallengeWorkspaceProps) {
   const [result, setResult] = useState<SubmissionResult | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [hintsUsed, setHintsUsed] = useState(0);
+
+  function handleNextHint() {
+    setHintsUsed((n) => Math.min(n + 1, challenge.hints.length));
+  }
 
   async function handleSubmit(code: string) {
     setIsSubmitting(true);
@@ -36,6 +43,12 @@ export function ChallengeWorkspace({ challenge }: ChallengeWorkspaceProps) {
       />
       <div className="grid gap-6 md:grid-cols-2">
         <TestResultsPanel result={result} />
+        <HintPanel
+          hints={challenge.hints}
+          hintsUsed={hintsUsed}
+          costPercent={challenge.hintCostPercent}
+          onNextHint={handleNextHint}
+        />
       </div>
     </div>
   );
