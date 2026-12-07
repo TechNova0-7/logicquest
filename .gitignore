@@ -8,3 +8,5 @@ venv/
 
 # Environment variables
 .env
+# Pytest
+.pytest_cache/
