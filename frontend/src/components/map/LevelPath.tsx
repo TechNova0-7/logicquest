@@ -1,6 +1,7 @@
 import { PathNode } from "./PathNode";
 import { getNodePosition, PATH_WIDTH, ROW_HEIGHT } from "@/lib/path";
 import type { MapNode } from "@/types/game";
+import { NodeLabel } from "./NodeLabel";
 
 interface LevelPathProps {
   nodes: MapNode[];
@@ -49,6 +50,9 @@ export function LevelPath({ nodes }: LevelPathProps) {
             style={{ left: x, top: y }}
           >
             <PathNode node={node} />
+            {node.status === "current" && (
+              <NodeLabel node={node} side={x > PATH_WIDTH / 2 ? "left" : "right"} />
+            )}
           </div>
         );
       })}
