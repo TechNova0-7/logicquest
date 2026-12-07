@@ -102,7 +102,7 @@ Never commit database credentials to GitHub.
 ### DATABASE_URL Format
 
 ```env
-DATABASE_URL=postgresql://postgres.tdxhtgrhzgqgkzqmmnyc:YOUR_PASSWORD@aws-0-ap-south-1.pooler.supabase.com:5432/postgres?sslmode=require
+DATABASE_URL=postgresql+psycopg://postgres.tdxhtgrhzgqgkzqmmnyc:YOUR_PASSWORD@aws-0-ap-south-1.pooler.supabase.com:5432/postgres?sslmode=require
 ```
 
 Replace `YOUR_PASSWORD` with the actual database password in your local environment configuration.
@@ -249,7 +249,7 @@ The backend team can connect to the hosted Supabase PostgreSQL database named `p
 Example `.env`:
 
 ```env
-DATABASE_URL=postgresql://USERNAME:PASSWORD@HOST:5432/postgres?sslmode=require
+DATABASE_URL=postgresql+psycopg://USERNAME:PASSWORD@HOST:5432/postgres?sslmode=require
 ```
 
 For a SQLAlchemy backend using psycopg 3, an example connection setup is:
@@ -292,7 +292,7 @@ Important instructions:
 8. Keep hidden test case access restricted to trusted backend operations.
 9. Use the Session Pooler connection details provided above.
 10. Do not expose the database URL to the React frontend.
-
+11. Use a dedicated database role for the backend application with only the permissions it requires. Avoid using the PostgreSQL owner account as the application's regular database user.
 The backend is not yet implemented. These are integration instructions for the backend team.
 
 ## 9. Common Errors and Solutions
