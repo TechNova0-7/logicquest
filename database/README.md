@@ -1,8 +1,20 @@
 # LogicQuest Database
 
 ## Database Information
+
+### Local Database
 - **Database Name:** `logicquest_db`
 - **Database:** PostgreSQL 19
+
+### Hosted Database (Supabase)
+- **Database Name:** `postgres`
+- **Database:** PostgreSQL 17.12
+- **Supabase Project:** `logicquest`
+- **Region:** Mumbai, India (`ap-south-1`)
+- **Connection Method:** Session Pooler (IPv4)
+- **SSL:** Required
+
+### Backup Information
 - **Backup Format:** Plain SQL
 - **Backup File:** `logicquest_backup.sql`
 
@@ -19,27 +31,43 @@ The database contains seven tables:
 7. `hints` – Stores hints for programming challenges.
 
 ## Database Content
+
 - 1 subject
 - 6 phases
 - 29 levels
 - 290 Python challenges
-- 290 sample examples
+- 190 sample examples
 - 873 test cases
-- Hints table created and populated: 580 hints (2 progressive hints for each of the 290 challenges)
+- 580 hints (2 progressive hints for each of the 290 challenges)
 
 ## Backup and Restore
 
-The SQL backup is available in this folder:
+The local SQL backup is available in this folder:
 
 `logicquest_backup.sql`
 
-To restore the database, first create a PostgreSQL database named `logicquest_db`, then execute the backup using:
+To restore the backup into the local PostgreSQL database, first create a database named `logicquest_db`, then execute:
 
 ```bash
 psql -U postgres -d logicquest_db -f logicquest_backup.sql
 ```
 
+**Note:** This command is for restoring the local database. The hosted Supabase database uses the database name `postgres` and has already been migrated.
+
 ## Notes
+
 - Challenge difficulty is currently left NULL because it was not specified in the source PDF.
 - Challenge status is set to `draft`.
 - Sample examples and test cases are proposed based on the problem statements and should be reviewed by the team.
+
+## Hosted Database – Supabase
+
+The LogicQuest database is hosted on Supabase PostgreSQL.
+
+For hosted database connection details, migration instructions, backup and restore steps, security information, and verification results, refer to:
+
+[Supabase Migration Guide](SUPABASE_MIGRATION.md)
+
+The backend team should connect to the hosted database using the Supabase Session Pooler.
+
+Store the database connection string in a local `.env` file. Never commit database credentials to GitHub.
