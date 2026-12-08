@@ -37,15 +37,18 @@ def test_submit_result_open_and_profile():
     assert next(a for a in ach if a["code"] == "solved_1")["earned"] is True
 
 
-def test_submissions_hook_passes_rewards(monkeypatch):
-    import app.api.routes.submissions as subs
-    monkeypatch.setattr(subs, "execute_code", lambda code, timeout_seconds: {
+def test_submissions_hook_passes_rewards():
+    from app.grading import set_executor, set_test_case_source
+    set_test_case_source(lambda challenge_id: [])          # no test cases: "ran without errors" = pass
+    set_executor(lambda code, timeout_seconds: {
         "status": "success", "stdout": "ok\n", "stderr": "", "execution_time_ms": 1, "exit_code": 0})
-    r = client.post("/submissions", json={"challenge_id": 1002, "code": "print('ok')", "user_id": "stu2"}).json()
+    r = client.post("/submissions", json={"challenge_id": 1001, "code": "print('ok')", "user_id": "stu2"}).json()
     assert r["passed"] is True and r["rewards"]["xp_gained"] == 15
     # without user_id nothing changes for anonymous runs
     r = client.post("/submissions", json={"challenge_id": 1002, "code": "print('ok')"}).json()
     assert "rewards" not in r
+    set_executor(None)
+    set_test_case_source(None)
 
 
 def test_map_and_unlocked_endpoints():
