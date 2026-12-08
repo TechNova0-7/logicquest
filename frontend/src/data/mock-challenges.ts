@@ -38,6 +38,18 @@ export const mockSubmissionResult: SubmissionResult = {
   ],
 };
 
+// A fake result where every test passes
+export const mockPassingResult: SubmissionResult = {
+  challengeId: "palindrome",
+  results: [
+    { id: "t1", passed: true, hidden: false, input: "121", expectedOutput: "Palindrome", actualOutput: "Palindrome" },
+    { id: "t2", passed: true, hidden: false, input: "123", expectedOutput: "Not Palindrome", actualOutput: "Not Palindrome" },
+    { id: "t3", passed: true, hidden: true },
+    { id: "t4", passed: true, hidden: true },
+    { id: "t5", passed: true, hidden: true },
+  ],
+};
+
 // Find one challenge by its id (undefined if it doesn't exist)
 export function getMockChallenge(id: string): Challenge | undefined {
   return mockChallenges.find((c) => c.id === id);

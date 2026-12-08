@@ -1,16 +1,17 @@
+import Link from "next/link";
 import { Check, X } from "lucide-react";
 import { Card } from "@/components/ui/Card";
 import { Badge } from "@/components/ui/Badge";
-import Link from "next/link";
 import { buttonClasses } from "@/components/ui/Button";
 import { cn } from "@/lib/cn";
 import type { SubmissionResult } from "@/types/challenge";
 
 interface TestResultsPanelProps {
   result: SubmissionResult | null;
+  hintsUsed: number;
 }
 
-export function TestResultsPanel({ result }: TestResultsPanelProps) {
+export function TestResultsPanel({ result, hintsUsed }: TestResultsPanelProps) {
   // Nothing submitted yet
   if (!result) {
     return (
@@ -76,12 +77,22 @@ export function TestResultsPanel({ result }: TestResultsPanelProps) {
         </dl>
       )}
 
-      <Link
-        href={`/challenge/${result.challengeId}/run`}
-        className={buttonClasses("primary", "mt-4 w-full")}
-      >
-        See my code run
-      </Link>
+      {/* Next step: claim the reward, or go find the bug */}
+      {allPassed ? (
+        <Link
+          href={`/challenge/${result.challengeId}/solved?hints=${hintsUsed}`}
+          className={buttonClasses("pink", "mt-4 w-full")}
+        >
+          Claim reward →
+        </Link>
+      ) : (
+        <Link
+          href={`/challenge/${result.challengeId}/run`}
+          className={buttonClasses("primary", "mt-4 w-full")}
+        >
+          See my code run
+        </Link>
+      )}
     </Card>
   );
 }

@@ -3,10 +3,9 @@
 import { useState } from "react";
 import { EditorPanel } from "./EditorPanel";
 import { TestResultsPanel } from "./TestResultsPanel";
-import { mockSubmissionResult } from "@/data/mock-challenges";
 import { HintPanel } from "./HintPanel";
+import { mockPassingResult, mockSubmissionResult } from "@/data/mock-challenges";
 import type { Challenge, SubmissionResult } from "@/types/challenge";
-
 
 interface ChallengeWorkspaceProps {
   challenge: Challenge;
@@ -29,7 +28,10 @@ export function ChallengeWorkspace({ challenge }: ChallengeWorkspaceProps) {
     console.log("Submitting:", code);
     await new Promise((resolve) => setTimeout(resolve, 800));
 
-    setResult(mockSubmissionResult);
+    // TEMPORARY: stands in for the Python Execution Engine
+    const looksFixed = code.includes("original");
+    setResult(looksFixed ? mockPassingResult : mockSubmissionResult);
+
     setIsSubmitting(false);
   }
 
@@ -42,7 +44,7 @@ export function ChallengeWorkspace({ challenge }: ChallengeWorkspaceProps) {
         isSubmitting={isSubmitting}
       />
       <div className="grid gap-6 md:grid-cols-2">
-        <TestResultsPanel result={result} />
+        <TestResultsPanel result={result} hintsUsed={hintsUsed} />
         <HintPanel
           hints={challenge.hints}
           hintsUsed={hintsUsed}
